@@ -3,7 +3,7 @@
     {
       "id": "hero-mockup",
       "description": "ease it app main screen hero",
-      "imageUrl": "/images/main-screen-ease-it.png",
+      "imageUrl": "/images/main-screen-ease-it-1.png",
       "imageHint": "mobile onboarding"
     },
     {
@@ -21,13 +21,13 @@
     {
       "id": "emotion-picker",
       "description": "Minimalist emotion selection interface",
-      "imageUrl": "/images/select-emotion.png",
+      "imageUrl": "/images/select-emotionn.png",
       "imageHint": "interface elements"
     },
     {
       "id": "reflection-calendar",
       "description": "Circular reflection calendar showing progress",
-      "imageUrl": "/images/reflection.png",
+      "imageUrl": "/images/reflecting.png",
       "imageHint": "data visualization"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": "community-feed",
       "description": "Supportive community feed with hugs",
-      "imageUrl": "/images/reflection-habit-builder.png",
+      "imageUrl": "/images/reflectionn.png",
       "imageHint": "community feed"
     }
   ]

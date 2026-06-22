@@ -27,7 +27,7 @@ export default function EaseItCaseStudy() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative w-full max-w-[280px]">
               <MockupDevice 
-                src={images.find(img => img.id === 'hero-mockup')?.imageUrl || '/images/main-screen-ease-it.png'} 
+                src={'/images/main-screen-ease-it.png'} 
                 alt="ease it app mockup" 
                 className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
                 hint="mobile onboarding"
@@ -345,13 +345,13 @@ export default function EaseItCaseStudy() {
 
             {/* Decision 2 */}
             <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-6 hover:shadow-md transition-all duration-500 group flex flex-col">
-              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">02. Validation</div>
-              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Support Over Validation</h3>
+              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">02. Safety</div>
+              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Safety Before Sharing</h3>
               <p className="text-lg font-light leading-relaxed text-muted-foreground flex-1">
-                Reactions are replaced with “Hugs.” No likes, rankings, or engagement hierarchy.
+                Sensitive content tagging before posting + viewer-side content filters.
               </p>
               <div className="pt-6 border-t border-border/10">
-                <p className="text-sm font-medium text-primary/80">👉 Shifts focus from validation to emotional acknowledgment</p>
+                <p className="text-sm font-medium text-primary/80">👉 Prevents emotional triggering in community spaces</p>
               </div>
             </div>
 
@@ -369,13 +369,13 @@ export default function EaseItCaseStudy() {
 
             {/* Decision 4 */}
             <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-6 hover:shadow-md transition-all duration-500 group flex flex-col">
-              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">04. Safety</div>
-              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Safety Before Sharing</h3>
+              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">04. Moderation</div>
+              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Frictionless Moderation</h3>
               <p className="text-lg font-light leading-relaxed text-muted-foreground flex-1">
-                Sensitive content tagging before posting + viewer-side content filters.
+                Simple 3-step reporting with immediate action, no long forms.
               </p>
               <div className="pt-6 border-t border-border/10">
-                <p className="text-sm font-medium text-primary/80">👉 Prevents emotional triggering in community spaces</p>
+                <p className="text-sm font-medium text-primary/80">👉 Protects users without adding stress during distress</p>
               </div>
             </div>
 
@@ -393,13 +393,13 @@ export default function EaseItCaseStudy() {
 
             {/* Decision 6 */}
             <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-6 hover:shadow-md transition-all duration-500 group flex flex-col">
-              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">06. Moderation</div>
-              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Frictionless Moderation</h3>
+              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">06. Hugs</div>
+              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Support Over Validation</h3>
               <p className="text-lg font-light leading-relaxed text-muted-foreground flex-1">
-                Simple 3-step reporting with immediate action, no long forms.
+                Reactions are replaced with “Hugs.” No likes, rankings, or engagement hierarchy.
               </p>
               <div className="pt-6 border-t border-border/10">
-                <p className="text-sm font-medium text-primary/80">👉 Protects users without adding stress during distress</p>
+                <p className="text-sm font-medium text-primary/80">👉 Shifts focus from validation to emotional acknowledgment</p>
               </div>
             </div>
           </div>
@@ -519,21 +519,37 @@ export default function EaseItCaseStudy() {
         </div>
       </section>
 
-      {/* Reflection */}
+      {/* Learnings Section */}
       <section id="learnings" className="section-padding bg-foreground text-background relative z-10">
-        <div className="max-w-4xl mx-auto space-y-20">
-          <h2 className="font-headline text-6xl md:text-9xl font-bold opacity-90 tracking-tighter">Reflection.</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-20">
+        <div className="max-w-5xl mx-auto space-y-24">
+          <div className="space-y-10">
+             <Badge variant="outline" className="text-primary-foreground/30 border-primary-foreground/20 bg-primary-foreground/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">The Conclusion</Badge>
+             <h2 className="font-headline text-6xl md:text-9xl font-bold opacity-90 tracking-tighter">Learnings.</h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24">
             <div className="space-y-8">
-              <h3 className="font-headline text-3xl font-semibold text-primary-foreground/90">Function Over Convention</h3>
+              <h3 className="font-headline text-3xl font-semibold text-primary-foreground/90">Emotional UX needs fewer social metrics</h3>
               <p className="font-light text-xl leading-relaxed opacity-70">
-                Designing for emotional wellbeing required questioning common social conventions. Small interaction decisions, such as removing public metrics, had a larger emotional impact than adding complex features.
+                Removing likes and followers reduces validation pressure and improves honest expression.
               </p>
             </div>
             <div className="space-y-8">
-              <h3 className="font-headline text-3xl font-semibold text-primary-foreground/90">Safety as a Foundation</h3>
+              <h3 className="font-headline text-3xl font-semibold text-primary-foreground/90">Microcopy changes emotional meaning</h3>
               <p className="font-light text-xl leading-relaxed opacity-70">
-                Emotional safety isn't a feature; it's the core architecture. Building a product where users can be vulnerable means designing friction back into the experience—asking "Are you ready?" is a gesture of profound care.
+                Simple shifts like “Likes” → “Hugs” change interaction from validation to support.
+              </p>
+            </div>
+            <div className="space-y-8">
+              <h3 className="font-headline text-3xl font-semibold text-primary-foreground/90">Safety must be built-in</h3>
+              <p className="font-light text-xl leading-relaxed opacity-70">
+                User safety should be designed into the system, not added later as a fix.
+              </p>
+            </div>
+            <div className="space-y-8">
+              <h3 className="font-headline text-3xl font-semibold text-primary-foreground/90">Less control reduces harm</h3>
+              <p className="font-light text-xl leading-relaxed opacity-70">
+                Fewer, intentional features create a calmer and more emotionally safe experience.
               </p>
             </div>
           </div>
