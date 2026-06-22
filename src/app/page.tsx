@@ -25,11 +25,22 @@ export default function EaseItCaseStudy() {
       {/* Hero Section */}
       <section className="relative pt-48 pb-24 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          {/* Mockup on the Left */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-start order-2 lg:order-1">
+            <div className="relative w-full max-w-[280px]">
+              <MockupDevice 
+                src="/images/main-screen-ease-it-1.png" 
+                alt="ease it app mockup" 
+                className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
+              />
+            </div>
+          </div>
+
           {/* Text Content */}
-          <div className="lg:col-span-7 space-y-16">
+          <div className="lg:col-span-7 space-y-16 order-1 lg:order-2">
             <div className="space-y-12">
               <div className="space-y-2">
-                <h1 className="font-headline text-7xl md:text-9xl font-semibold tracking-tighter text-foreground lowercase leading-none">
+                <h1 className="font-headline text-[10rem] md:text-[14rem] font-semibold tracking-tighter text-foreground lowercase leading-[0.8] mb-8">
                   ease it
                 </h1>
               </div>
@@ -65,18 +76,6 @@ export default function EaseItCaseStudy() {
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Focus</p>
                 <p className="text-lg font-medium leading-tight">Mental Wellbeing · Community · Emotional Safety</p>
               </div>
-            </div>
-          </div>
-
-          {/* Mockup on the Right */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="relative w-full max-w-[280px]">
-              <MockupDevice 
-                src={images[0].imageUrl} 
-                alt={images[0].description} 
-                hint={images[0].imageHint}
-                className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
-              />
             </div>
           </div>
         </div>
