@@ -1,4 +1,3 @@
-
 'use client';
 
 import Image from 'next/image';
@@ -15,7 +14,7 @@ export function MockupDevice({ src, alt, className, hint }: MockupDeviceProps) {
   return (
     <div className={cn("relative mx-auto w-full group perspective-1000", className)}>
       <div className="relative preserve-3d animate-float-tilt transition-transform duration-700 hover:rotate-x-0 hover:rotate-y-0">
-        {/* Phone Case Frame - Using a slightly darker, refined frame */}
+        {/* Phone Case Frame */}
         <div className="relative aspect-[9/18.5] rounded-[3.5rem] border-[10px] border-[#1A1A1A] bg-[#1A1A1A] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.4)] overflow-hidden">
           {/* Screen Content Container */}
           <div className="absolute inset-0 overflow-hidden rounded-[2.8rem] bg-[#FDFBF7] z-10">
@@ -25,7 +24,7 @@ export function MockupDevice({ src, alt, className, hint }: MockupDeviceProps) {
                 src={src}
                 alt={alt}
                 fill
-                className="object-cover"
+                className="object-cover object-top"
                 data-ai-hint={hint}
                 priority
                 unoptimized
