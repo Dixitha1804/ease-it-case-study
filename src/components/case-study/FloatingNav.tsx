@@ -22,7 +22,7 @@ export function FloatingNav() {
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         {/* Brand */}
         <div className="flex items-center gap-3">
-          <div className="w-4 h-4 rounded-full bg-primary/40" />
+          <div className="w-4 h-4 rounded-full bg-[#4E88CB]" />
           <div className="flex items-center gap-2">
             <span className="text-sm font-semibold tracking-[0.05em] text-foreground font-headline lowercase">ease it</span>
             <span className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground font-light font-body">/ Case Study</span>
