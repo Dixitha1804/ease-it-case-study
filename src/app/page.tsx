@@ -28,9 +28,10 @@ export default function EaseItCaseStudy() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative w-full max-w-[280px]">
               <MockupDevice 
-                src="/images/main-screen-ease-it-1.png" 
+                src="https://picsum.photos/seed/hero/600/1300" 
                 alt="ease it app mockup" 
                 className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
+                hint="mobile onboarding"
               />
             </div>
           </div>

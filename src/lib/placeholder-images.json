@@ -1,46 +1,40 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-phone",
-      "description": "ease it mobile app onboarding screen with starry background and logo",
-      "imageUrl": "/images/main-screen-ease-it-1.png",
-      "imageHint": "mobile onboarding"
+      "id": "aura-mockup",
+      "description": "ease it aura identity selection screen",
+      "imageUrl": "https://picsum.photos/seed/aura/600/1300",
+      "imageHint": "abstract aura"
     },
     {
-      "id": "aura-mockup",
-      "description": "User profile showing the unique aura generator",
-      "imageUrl": "https://picsum.photos/seed/aura/800/1600",
-      "imageHint": "abstract colorful aura"
+      "id": "journal-mockup",
+      "description": "ease it private journaling space",
+      "imageUrl": "https://picsum.photos/seed/journal/600/1300",
+      "imageHint": "minimalist text"
     },
     {
       "id": "emotion-picker",
       "description": "Minimalist emotion selection interface",
-      "imageUrl": "https://picsum.photos/seed/emotion/800/1600",
-      "imageHint": "minimalist interface elements"
+      "imageUrl": "https://picsum.photos/seed/emotion/600/1300",
+      "imageHint": "interface elements"
     },
     {
       "id": "reflection-calendar",
-      "description": "Circular reflection calendar showing habit progress",
-      "imageUrl": "https://picsum.photos/seed/calendar/800/1600",
-      "imageHint": "abstract geometric patterns"
-    },
-    {
-      "id": "journal-mockup",
-      "description": "Clean personal journaling interface",
-      "imageUrl": "https://picsum.photos/seed/journal/800/1600",
-      "imageHint": "minimalist typography interface"
+      "description": "Circular reflection calendar showing progress",
+      "imageUrl": "https://picsum.photos/seed/calendar/600/1300",
+      "imageHint": "data visualization"
     },
     {
       "id": "safety-settings",
       "description": "Emotional safety boundaries and filter settings",
-      "imageUrl": "https://picsum.photos/seed/safety/800/1600",
-      "imageHint": "safety toggle interface"
+      "imageUrl": "https://picsum.photos/seed/safety/600/1300",
+      "imageHint": "safety toggle"
     },
     {
       "id": "community-feed",
-      "description": "Supportive community feed with hugs and shared stories",
-      "imageUrl": "https://picsum.photos/seed/community/800/1600",
-      "imageHint": "community story feed"
+      "description": "Supportive community feed with hugs",
+      "imageUrl": "https://picsum.photos/seed/community/600/1300",
+      "imageHint": "community feed"
     }
   ]
 }
