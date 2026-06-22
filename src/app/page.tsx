@@ -497,43 +497,31 @@ export default function EaseItCaseStudy() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 items-start">
-            <div className="space-y-12 pt-12">
+            <div className="flex justify-center">
               <MockupDevice 
                 src={images.find(img => img.id === 'aura-mockup')?.imageUrl || ''} 
                 alt="Aura Identity" 
                 hint="aura screen"
-                className="rotate-y-[8deg]"
+                animate={false}
               />
-              <div className="px-8 text-center space-y-4">
-                <h3 className="text-2xl font-bold font-headline">Aura Identity</h3>
-                <p className="text-muted-foreground font-light">Dynamic, generative identity that evolves with your emotional journey.</p>
-              </div>
             </div>
             
-            <div className="space-y-12">
+            <div className="flex justify-center">
               <MockupDevice 
                 src={images.find(img => img.id === 'journal-mockup')?.imageUrl || ''} 
                 alt="Journal Interface" 
                 hint="journal screen"
-                className="scale-110"
+                animate={false}
               />
-              <div className="px-8 text-center space-y-4">
-                <h3 className="text-2xl font-bold font-headline">Conscious Journaling</h3>
-                <p className="text-muted-foreground font-light">A minimalist space for deep reflection and intentional sharing.</p>
-              </div>
             </div>
 
-            <div className="space-y-12 pt-12">
+            <div className="flex justify-center">
               <MockupDevice 
                 src={images.find(img => img.id === 'emotion-picker')?.imageUrl || ''} 
                 alt="Emotion Picker" 
                 hint="emotion screen"
-                className="rotate-y-[-8deg]"
+                animate={false}
               />
-              <div className="px-8 text-center space-y-4">
-                <h3 className="text-2xl font-bold font-headline">Emotional Clarity</h3>
-                <p className="text-muted-foreground font-light">Structured tools to help identify and navigate complex feelings.</p>
-              </div>
             </div>
           </div>
         </div>

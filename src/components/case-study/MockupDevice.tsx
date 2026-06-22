@@ -8,12 +8,16 @@ interface MockupDeviceProps {
   alt: string;
   className?: string;
   hint?: string;
+  animate?: boolean;
 }
 
-export function MockupDevice({ src, alt, className, hint }: MockupDeviceProps) {
+export function MockupDevice({ src, alt, className, hint, animate = true }: MockupDeviceProps) {
   return (
     <div className={cn("relative mx-auto w-full group perspective-1000", className)}>
-      <div className="relative preserve-3d animate-float-tilt transition-transform duration-700 hover:rotate-x-0 hover:rotate-y-0">
+      <div className={cn(
+        "relative preserve-3d transition-transform duration-700 hover:rotate-x-0 hover:rotate-y-0",
+        animate && "animate-float-tilt"
+      )}>
         {/* Phone Case Frame */}
         <div className="relative aspect-[9/19.5] rounded-[3.5rem] border-[10px] border-[#1A1A1A] bg-[#1A1A1A] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.4)] overflow-hidden">
           {/* Screen Content Container */}
