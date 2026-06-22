@@ -74,7 +74,7 @@ export default function EaseItCaseStudy() {
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Focus</p>
-                <p className="text-lg font-medium leading-tight">Mental Wellbeing · Community · Emotional Safety</p>
+                <p className="text-lg font-medium leading-tight text-balance">Mental Wellbeing · Community · Emotional Safety</p>
               </div>
             </div>
           </div>
@@ -190,7 +190,7 @@ export default function EaseItCaseStudy() {
           <div className="p-12 md:p-20 rounded-[4rem] bg-foreground text-background space-y-10 shadow-2xl">
             <div className="space-y-4">
               <span className="text-[10px] uppercase tracking-[0.4em] font-bold text-primary-foreground/40">Common pattern observed</span>
-              <p className="text-2xl md:text-4xl font-light leading-relaxed opacity-90">
+              <p className="text-2xl md:text-4xl font-light leading-relaxed opacity-90 text-balance">
                 Users want <strong className="font-bold text-white">emotional expression</strong> and <strong className="font-bold text-white">peer support</strong>, but feel restricted by judgment, exposure anxiety, and overwhelming content environments.
               </p>
             </div>
@@ -265,6 +265,63 @@ export default function EaseItCaseStudy() {
           <div className="pt-8 text-center">
             <p className="text-xl md:text-2xl font-light italic text-muted-foreground">
               "These principles guided every interaction decision"
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Core User Flow Section */}
+      <section id="flow" className="section-padding bg-transparent relative z-10 border-b border-border/10">
+        <div className="max-w-7xl mx-auto space-y-24">
+          <div className="space-y-10">
+            <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Core User Flow</Badge>
+            <h2 className="font-headline text-4xl md:text-6xl font-bold leading-[1.2] tracking-tight text-foreground">
+              A journey from private reflection <br />
+              <span className="text-primary/60 italic">to community connection.</span>
+            </h2>
+          </div>
+
+          <div className="relative">
+            {/* The Flow Line (Desktop) */}
+            <div className="hidden lg:block absolute top-12 left-0 w-full h-px bg-border/40 -translate-y-1/2 z-0" />
+            
+            <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-4">
+              {[
+                "Reflect",
+                "Choose Emotion",
+                "Write",
+                "Review",
+                "Decide (Private / Share)",
+                "Safety Layer",
+                "Community"
+              ].map((step, i) => (
+                <div key={i} className="flex flex-col items-center text-center space-y-6 group w-full lg:w-auto">
+                  <div className="w-24 h-24 rounded-[2rem] bg-white border border-border/40 shadow-sm flex items-center justify-center transition-all duration-500 group-hover:border-primary group-hover:shadow-md relative">
+                    <span className="text-primary font-bold font-headline text-sm">{i + 1}</span>
+                    {/* Arrow for mobile */}
+                    {i < 6 && (
+                      <div className="lg:hidden absolute -bottom-8 left-1/2 -translate-x-1/2">
+                        <ArrowRight className="h-4 w-4 text-muted-foreground/30 rotate-90" />
+                      </div>
+                    )}
+                    {/* Arrow for desktop */}
+                    {i < 6 && (
+                      <div className="hidden lg:block absolute -right-6 top-1/2 -translate-y-1/2">
+                        <ArrowRight className="h-4 w-4 text-muted-foreground/20" />
+                      </div>
+                    )}
+                  </div>
+                  <div className="max-w-[120px]">
+                    <p className="text-sm font-bold font-headline text-foreground leading-snug">{step}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+          
+          <div className="pt-8 text-center">
+            <p className="text-xl md:text-2xl font-light italic text-muted-foreground">
+              "Designed for conscious, intentional sharing."
             </p>
           </div>
         </div>
