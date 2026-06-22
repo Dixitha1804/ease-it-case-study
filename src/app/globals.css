@@ -4,27 +4,27 @@
 
 @layer base {
   :root {
-    --background: 210 20% 98%; /* Slightly blue-tinted white for a cleaner look */
-    --foreground: 0 0% 10%; /* Near Black */
+    --background: 40 33% 98%; /* Warm cream background */
+    --foreground: 0 0% 10%;
     --card: 0 0% 100%;
     --card-foreground: 0 0% 10%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 10%;
-    --primary: 212 51% 41%; /* #34659F */
+    --primary: 212 51% 41%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 212 35% 92%; /* Very light blue */
+    --secondary: 40 20% 95%;
     --secondary-foreground: 212 51% 20%;
-    --muted: 210 20% 95%;
+    --muted: 40 10% 94%;
     --muted-foreground: 0 0% 40%;
     --accent: 212 35% 92%;
     --accent-foreground: 212 51% 41%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 210 20% 90%;
-    --input: 210 20% 90%;
+    --border: 40 10% 90%;
+    --input: 40 10% 90%;
     --ring: 212 51% 41%;
     --radius: 1rem;
-    --brand-blue: 212 56% 55%; /* #4E88CB */
+    --brand-blue: 212 56% 55%;
   }
 }
 
@@ -76,11 +76,6 @@
   transform: translateY(0);
 }
 
-/* Brand Blue Class */
-.text-brand-blue {
-  color: #4E88CB;
-}
-
 @keyframes drift {
   0% { transform: translate(0, 0) scale(1); }
   33% { transform: translate(30px, -50px) scale(1.1); }
@@ -94,4 +89,13 @@
 
 .animate-drift-slow {
   animation: drift 30s ease-in-out infinite reverse;
+}
+
+@keyframes float-tilt {
+  0%, 100% { transform: translateY(0) rotateX(4deg) rotateY(-8deg) rotateZ(1deg); }
+  50% { transform: translateY(-20px) rotateX(6deg) rotateY(-10deg) rotateZ(0deg); }
+}
+
+.animate-float-tilt {
+  animation: float-tilt 8s ease-in-out infinite;
 }
