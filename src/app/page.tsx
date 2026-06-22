@@ -162,7 +162,7 @@ export default function EaseItCaseStudy() {
 
       {/* Design Principles Section */}
       <section id="principles" className="section-padding bg-transparent relative z-10 border-b border-border/10">
-        <div className="max-w-5xl mx-auto space-y-24">
+        <div className="max-w-7xl mx-auto space-y-24">
           <div className="space-y-10">
             <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Design Principles</Badge>
             <h2 className="font-headline text-4xl md:text-6xl font-bold leading-[1.2] tracking-tight text-foreground">
@@ -170,7 +170,7 @@ export default function EaseItCaseStudy() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Principle 1 */}
             <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-8 hover:shadow-md transition-all duration-500 group">
               <div className="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
@@ -209,6 +209,25 @@ export default function EaseItCaseStudy() {
                 </p>
               </div>
             </div>
+
+            {/* Principle 4 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-8 hover:shadow-md transition-all duration-500 group">
+              <div className="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+                <span className="text-primary font-bold font-headline text-sm">04</span>
+              </div>
+              <div className="space-y-4">
+                <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Emotional Safety by Default</h3>
+                <p className="text-lg font-light leading-relaxed text-muted-foreground">
+                  Interactions are built to protect emotional safety, letting users control sensitive content, advice, and comments on their posts.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="pt-8 text-center">
+            <p className="text-xl md:text-2xl font-light italic text-muted-foreground">
+              "These principles guided every interaction decision"
+            </p>
           </div>
         </div>
       </section>
