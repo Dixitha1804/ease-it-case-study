@@ -46,7 +46,7 @@ export default function EaseItCaseStudy() {
               </div>
               
               <div className="space-y-8">
-                <h2 className="font-headline text-5xl md:text-7xl font-semibold tracking-tight text-foreground/90 leading-[1.1]">
+                <h2 className="font-headline text-3xl md:text-5xl font-semibold tracking-tight text-foreground/90 leading-[1.1]">
                   Share. Connect.<br />
                   <span className="text-[#4E88CB]">Breath.</span>
                 </h2>
