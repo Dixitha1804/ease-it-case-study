@@ -24,6 +24,7 @@
     --input: 40 15% 85%;
     --ring: 212 51% 41%;
     --radius: 1rem;
+    --brand-blue: 212 56% 55%; /* #4E88CB */
   }
 }
 
@@ -73,4 +74,9 @@
 .reveal-on-scroll.active {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Brand Blue Class */
+.text-brand-blue {
+  color: #4E88CB;
 }

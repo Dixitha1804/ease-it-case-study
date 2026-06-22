@@ -2,7 +2,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Ease It | Product Design Case Study',
+  title: 'ease it | Product Design Case Study',
   description: 'Designing a wellbeing ecosystem where reflection stays personal while support stays human.',
 };
 
