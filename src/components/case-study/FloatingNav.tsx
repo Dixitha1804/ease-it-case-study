@@ -37,6 +37,7 @@ export function FloatingNav() {
           <a href="#principles" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Principles</a>
           <a href="#flow" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Flow</a>
           <a href="#decisions" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Decisions</a>
+          <a href="#visuals" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Visuals</a>
           <a href="#learnings" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Learnings</a>
         </div>
 

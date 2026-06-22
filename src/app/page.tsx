@@ -405,6 +405,86 @@ export default function EaseItCaseStudy() {
         </div>
       </section>
 
+      {/* Visual System Section */}
+      <section id="visuals" className="section-padding bg-transparent relative z-10 border-b border-border/10">
+        <div className="max-w-7xl mx-auto space-y-24">
+          <div className="space-y-10">
+            <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Visual System</Badge>
+            <h2 className="font-headline text-4xl md:text-6xl font-bold leading-[1.2] tracking-tight text-foreground">
+              Designed to reduce cognitive <br className="hidden md:block" />
+              and emotional load.
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            {/* Color Palette */}
+            <div className="lg:col-span-5 space-y-12">
+              <div className="space-y-6">
+                <p className="text-[10px] uppercase tracking-[0.3em] font-bold text-muted-foreground">The Palette</p>
+                <div className="space-y-4">
+                  <div className="flex items-center gap-6 p-6 rounded-[2.5rem] bg-white border border-border/40 shadow-sm group hover:shadow-md transition-all">
+                    <div className="w-16 h-16 rounded-3xl bg-[#FBF5E7] border border-border/20 shadow-inner" />
+                    <div>
+                      <p className="text-lg font-bold">Cream Background</p>
+                      <p className="text-sm text-muted-foreground font-mono">#FBF5E7</p>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-6 p-6 rounded-[2.5rem] bg-white border border-border/40 shadow-sm group hover:shadow-md transition-all">
+                    <div className="w-16 h-16 rounded-3xl bg-[#277ED3] shadow-lg shadow-[#277ED3]/20" />
+                    <div>
+                      <p className="text-lg font-bold">Calming Blue</p>
+                      <p className="text-sm text-muted-foreground font-mono">#277ED3</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="space-y-6 p-10 rounded-[3rem] bg-[#FBF5E7] border border-border/20">
+                <p className="text-[10px] uppercase tracking-[0.3em] font-bold text-primary/60">UI Philosophy</p>
+                <h3 className="text-2xl font-bold font-headline leading-tight">Minimal, calm UI spacing</h3>
+                <p className="text-lg font-light text-muted-foreground leading-relaxed">
+                  Generous negative space and a soft color palette work together to lower anxiety levels and keep the focus on emotional clarity.
+                </p>
+              </div>
+            </div>
+
+            {/* Identity & Auras */}
+            <div className="lg:col-span-7 space-y-12">
+              <div className="relative aspect-[16/10] rounded-[4rem] overflow-hidden bg-foreground shadow-2xl group">
+                {/* Simulated Aura Background */}
+                <div className="absolute inset-0 bg-gradient-to-br from-[#277ED3]/20 via-transparent to-primary/10" />
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-[#277ED3]/30 blur-[100px] rounded-full animate-drift" />
+                <div className="absolute top-1/3 right-1/4 w-48 h-48 bg-purple-500/20 blur-[80px] rounded-full animate-drift-slow" />
+                
+                <div className="relative z-10 h-full flex flex-col items-center justify-center p-12 text-center space-y-8">
+                  <p className="text-[10px] uppercase tracking-[0.4em] font-bold text-white/40">Visual Identity</p>
+                  <h3 className="text-4xl md:text-5xl font-bold text-white tracking-tight leading-tight">
+                    Aura Gradients <br />
+                    for Identity
+                  </h3>
+                  <p className="text-lg font-light text-white/60 max-w-md">
+                    Instead of personal photos, users are represented by dynamic, generative auras that reflect their unique emotional journey.
+                  </p>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="p-8 rounded-[3rem] border border-border/40 bg-white space-y-4">
+                  <p className="text-sm font-bold text-primary italic">Typography</p>
+                  <p className="text-2xl font-headline font-semibold">Poppins & Inter</p>
+                  <p className="text-sm text-muted-foreground">Elegant headlines paired with legible body text for a premium reading experience.</p>
+                </div>
+                <div className="p-8 rounded-[3rem] border border-border/40 bg-white space-y-4">
+                  <p className="text-sm font-bold text-primary italic">Iconography</p>
+                  <p className="text-2xl font-headline font-semibold">Soft & Rounded</p>
+                  <p className="text-sm text-muted-foreground">Custom soft-blue icons that feel human and approachable, never clinical.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Reflection */}
       <section id="learnings" className="section-padding bg-foreground text-background relative z-10">
         <div className="max-w-4xl mx-auto space-y-20">
