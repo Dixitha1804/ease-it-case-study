@@ -1,3 +1,4 @@
+
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';
@@ -11,12 +12,12 @@ export default function EaseItCaseStudy() {
   const images = PlaceHolderImages;
 
   return (
-    <main className="min-h-screen bg-background selection:bg-primary/10 relative overflow-x-hidden">
+    <main className="min-h-screen bg-[#FDFBF7] selection:bg-primary/10 relative overflow-x-hidden">
       {/* Background Cloud Gradients */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
-        <div className="absolute top-[5%] right-[-5%] w-[50vw] h-[50vw] bg-[#4E88CB]/10 blur-[140px] rounded-full animate-drift-slow" />
-        <div className="absolute bottom-[5%] left-[-10%] w-[45vw] h-[45vw] bg-[#4E88CB]/8 blur-[120px] rounded-full animate-drift" />
-        <div className="absolute top-[35%] left-[10%] w-[35vw] h-[35vw] bg-accent/30 blur-[130px] rounded-full animate-drift-slow opacity-60" />
+        <div className="absolute top-[-10%] right-[-5%] w-[60vw] h-[60vw] bg-[#4E88CB]/15 blur-[120px] rounded-full animate-drift-slow" />
+        <div className="absolute bottom-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-[#4E88CB]/10 blur-[140px] rounded-full animate-drift" />
+        <div className="absolute top-[30%] left-[5%] w-[40vw] h-[40vw] bg-accent/20 blur-[130px] rounded-full animate-drift-slow opacity-40" />
       </div>
 
       <FloatingNav />
@@ -27,19 +28,17 @@ export default function EaseItCaseStudy() {
           <div className="lg:col-span-7 space-y-16">
             <div className="space-y-10">
               <div className="space-y-4">
-                <Badge variant="outline" className="text-muted-foreground/60 border-foreground/10 bg-transparent rounded-full px-4 py-1 text-[10px] uppercase tracking-widest font-body font-bold">
-                  Product Design Case Study
-                </Badge>
-                <h1 className="font-headline text-8xl md:text-[10rem] font-medium leading-[0.8] tracking-tighter text-foreground lowercase">
+                <h1 className="font-headline text-8xl md:text-9xl font-medium tracking-tighter text-foreground lowercase">
                   ease it
                 </h1>
               </div>
               
               <div className="space-y-8">
-                <h2 className="font-headline text-3xl md:text-5xl font-semibold tracking-tight text-foreground/90 max-w-[600px] leading-[1.1]">
-                  Share. Connect. <span className="text-[#4E88CB]">Breath.</span>
+                <h2 className="font-headline text-3xl md:text-5xl font-semibold tracking-tight text-foreground/90 leading-[1.1]">
+                  Share. Connect.<br />
+                  <span className="text-brand-blue">Breath.</span>
                 </h2>
-                <p className="max-w-[540px] text-lg md:text-[20px] text-muted-foreground font-body font-light leading-relaxed">
+                <p className="max-w-[480px] text-lg md:text-[20px] text-muted-foreground font-body font-light leading-relaxed">
                   A safe space for your thoughts, feelings, and moments.
                 </p>
               </div>
@@ -49,25 +48,25 @@ export default function EaseItCaseStudy() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-12 pt-16 border-t border-foreground/5 font-body">
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Role</p>
-                <p className="text-xl font-medium">Product Designer</p>
+                <p className="text-lg font-medium">Product Designer</p>
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Timeline</p>
-                <p className="text-xl font-medium">6 weeks</p>
+                <p className="text-lg font-medium">6 weeks</p>
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Platform</p>
-                <p className="text-xl font-medium">iOS & Android</p>
+                <p className="text-lg font-medium">iOS & Android</p>
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Focus</p>
-                <p className="text-xl font-medium leading-tight">Wellbeing</p>
+                <p className="text-lg font-medium">Wellbeing</p>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="relative group w-full max-w-[320px]">
+            <div className="relative w-full max-w-[280px]">
               <MockupDevice 
                 src={images[0].imageUrl} 
                 alt={images[0].description} 
@@ -116,14 +115,14 @@ export default function EaseItCaseStudy() {
                 </div>
               </div>
               <div className="col-span-12 md:col-span-7 flex justify-center items-center">
-                <MockupDevice src={images[0].imageUrl} alt="Community Feed" hint="app community feed" className="max-w-[320px]" />
+                <MockupDevice src={images[1].imageUrl} alt="Community Feed" hint="app community feed" className="max-w-[280px]" />
               </div>
             </div>
 
             {/* Chapter 2 */}
             <div className="editorial-grid items-center flex flex-col-reverse md:grid">
               <div className="col-span-12 md:col-span-7 flex justify-center items-center">
-                <MockupDevice src={images[2].imageUrl} alt="Emotion Picker" hint="emotion selection interface" className="max-w-[320px]" />
+                <MockupDevice src={images[2].imageUrl} alt="Emotion Picker" hint="emotion selection interface" className="max-w-[280px]" />
               </div>
               <div className="col-span-12 md:col-span-5 space-y-10 md:pl-20">
                 <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold font-body">Chapter 02</Badge>

@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-phone",
-      "description": "Ease It mobile app onboarding screen with starry background and start button",
-      "imageUrl": "https://picsum.photos/seed/easeit-onboarding/800/1600",
-      "imageHint": "mobile app onboarding starry"
+      "description": "Ease It mobile app onboarding screen with soft blue stars and start button",
+      "imageUrl": "https://picsum.photos/seed/easeit-stars/800/1600",
+      "imageHint": "minimalist blue stars"
     },
     {
       "id": "aura-mockup",
