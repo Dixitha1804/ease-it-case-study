@@ -1,4 +1,3 @@
-
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';
@@ -14,7 +13,7 @@ export default function EaseItCaseStudy() {
 
   return (
     <main className="min-h-screen bg-background selection:bg-primary/10 relative overflow-x-hidden">
-      {/* Background Cloud Gradients - Positioned as per reference */}
+      {/* Background Cloud Gradients */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
         {/* Top Right behind Phone */}
         <div className="absolute top-[5%] right-[-5%] w-[50vw] h-[50vw] bg-[#4E88CB]/10 blur-[140px] rounded-full animate-drift-slow" />
@@ -46,7 +45,7 @@ export default function EaseItCaseStudy() {
                 <h2 className="font-headline text-3xl md:text-5xl font-semibold tracking-tight text-foreground/90 max-w-[600px] leading-[1.1]">
                   Share. Connect. <span className="text-brand-blue">Breath.</span>
                 </h2>
-                <p className="max-w-[480px] text-xl md:text-2xl text-muted-foreground font-body font-light leading-relaxed">
+                <p className="max-w-[480px] text-lg md:text-xl text-muted-foreground font-body font-light leading-relaxed">
                   A safe space for your thoughts, feelings, and moments.
                 </p>
               </div>
@@ -106,42 +105,7 @@ export default function EaseItCaseStudy() {
         </div>
       </section>
 
-      {/* Problem Definition */}
-      <section className="section-padding bg-transparent relative z-10">
-        <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-32">
-            <span className="text-primary font-medium tracking-[0.2em] text-[10px] uppercase mb-6 block font-body">The Context</span>
-            <h2 className="font-headline text-5xl md:text-7xl font-bold tracking-tight">The Landscape of Isolation</h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 relative items-start">
-            <div className="text-center space-y-8 group font-body">
-              <div className="aspect-square bg-white shadow-sm rounded-full flex items-center justify-center p-8 mx-auto w-40 border border-border/10 group-hover:shadow-md transition-all duration-500">
-                <p className="font-headline font-semibold text-xl">Private Journaling</p>
-              </div>
-              <ArrowRight className="mx-auto rotate-90 md:rotate-0 text-muted-foreground/20 h-8 w-8" />
-              <p className="text-muted-foreground font-light text-lg">Isolation & Echo Chambers</p>
-            </div>
-
-            <div className="text-center space-y-8 md:pt-24 scale-110">
-              <div className="aspect-square bg-white shadow-xl rounded-full flex items-center justify-center p-8 mx-auto w-44 border-2 border-primary/20">
-                <p className="font-headline font-semibold text-2xl text-primary lowercase">ease it</p>
-              </div>
-              <p className="text-primary font-bold text-xs uppercase tracking-widest font-body">Shared Humanity</p>
-            </div>
-
-            <div className="text-center space-y-8 group font-body">
-              <div className="aspect-square bg-white shadow-sm rounded-full flex items-center justify-center p-8 mx-auto w-40 border border-border/10 group-hover:shadow-md transition-all duration-500">
-                <p className="font-headline font-semibold text-xl">Social Media</p>
-              </div>
-              <ArrowRight className="mx-auto rotate-90 md:rotate-0 text-muted-foreground/20 h-8 w-8" />
-              <p className="text-muted-foreground font-light text-lg">Performance & Pressure</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Chapters of Design Decisions */}
+      {/* Chapters */}
       <div id="chapters" className="bg-transparent relative z-10">
         <section className="section-padding border-t border-border/10">
           <div className="max-w-7xl mx-auto space-y-64">
@@ -181,7 +145,7 @@ export default function EaseItCaseStudy() {
         </section>
       </div>
 
-      {/* Paradigm Comparison */}
+      {/* Comparison */}
       <section id="final" className="section-padding bg-transparent relative z-10 backdrop-blur-[1px]">
         <div className="max-w-5xl mx-auto">
           <div className="mb-24 text-center">
@@ -217,12 +181,12 @@ export default function EaseItCaseStudy() {
         </div>
       </section>
 
-      {/* Experimental Tooling */}
+      {/* Tooling */}
       <div className="relative z-10">
         <PolishingTool />
       </div>
 
-      {/* Reflection & Closing */}
+      {/* Reflection */}
       <section id="learnings" className="section-padding bg-foreground text-background relative z-10">
         <div className="max-w-4xl mx-auto space-y-20">
           <h2 className="font-headline text-6xl md:text-9xl font-bold opacity-90 tracking-tighter">Reflection.</h2>

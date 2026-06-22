@@ -1,4 +1,3 @@
-
 import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
@@ -20,14 +19,14 @@ export function MockupDevice({ src, alt, className, hint }: MockupDeviceProps) {
             <Image
               src={src}
               alt={alt}
-              width={400}
-              height={822}
-              className="h-full w-full object-cover"
+              fill
+              className="object-cover"
               data-ai-hint={hint}
+              priority
             />
             
             {/* Mock App Content Shine */}
-            <div className="absolute inset-0 bg-gradient-to-tr from-black/5 via-white/10 to-transparent pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-tr from-black/10 via-white/5 to-transparent pointer-events-none" />
             
             {/* Dynamic Island */}
             <div className="absolute top-4 left-1/2 -translate-x-1/2 w-20 h-5 bg-[#121212] rounded-full z-20" />
