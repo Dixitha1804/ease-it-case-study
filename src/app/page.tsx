@@ -6,7 +6,7 @@ import { FloatingNav } from '@/components/case-study/FloatingNav';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { ArrowRight, Quote } from 'lucide-react';
+import { ArrowRight, Quote, ChevronRight } from 'lucide-react';
 
 export default function EaseItCaseStudy() {
   const images = PlaceHolderImages;
@@ -90,7 +90,7 @@ export default function EaseItCaseStudy() {
           </h2>
           <div className="space-y-10 text-xl md:text-2xl font-light leading-relaxed text-muted-foreground max-w-4xl">
             <p>
-              <strong className="font-bold text-foreground text-foreground">ease it</strong> is a wellbeing platform where users can privately reflect, anonymously share their stories, and find support without compromising their peace.
+              <strong className="font-bold text-foreground">ease it</strong> is a wellbeing platform where users can privately reflect, anonymously share their stories, and find support without compromising their peace.
             </p>
           </div>
         </div>
@@ -273,47 +273,41 @@ export default function EaseItCaseStudy() {
       {/* Core User Flow Section */}
       <section id="flow" className="section-padding bg-transparent relative z-10 border-b border-border/10">
         <div className="max-w-7xl mx-auto space-y-24">
-          <div className="space-y-10">
+          <div className="space-y-10 text-center md:text-left">
             <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Core User Flow</Badge>
             <h2 className="font-headline text-4xl md:text-6xl font-bold leading-[1.2] tracking-tight text-foreground">
-              A journey from private reflection <br />
+              A journey from private reflection <br className="hidden md:block" />
               <span className="text-primary/60 italic">to community connection.</span>
             </h2>
           </div>
 
           <div className="relative">
-            {/* The Flow Line (Desktop) */}
-            <div className="hidden lg:block absolute top-12 left-0 w-full h-px bg-border/40 -translate-y-1/2 z-0" />
-            
-            <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-4 md:gap-6 items-start">
               {[
-                "Reflect",
-                "Choose Emotion",
-                "Write",
-                "Review",
-                "Decide (Private / Share)",
-                "Safety Layer",
-                "Community"
+                { title: "Reflect", detail: "Initiate sharing" },
+                { title: "Choose Emotion", detail: "Incl. custom emotions" },
+                { title: "Write", detail: "Narrate thoughts" },
+                { title: "Review", detail: "Final verification" },
+                { title: "Decide", detail: "Private / Share" },
+                { title: "Safety Layer", detail: "Final boundary" },
+                { title: "Community", detail: "Find support" }
               ].map((step, i) => (
-                <div key={i} className="flex flex-col items-center text-center space-y-6 group w-full lg:w-auto">
-                  <div className="w-24 h-24 rounded-[2rem] bg-white border border-border/40 shadow-sm flex items-center justify-center transition-all duration-500 group-hover:border-primary group-hover:shadow-md relative">
-                    <span className="text-primary font-bold font-headline text-sm">{i + 1}</span>
-                    {/* Arrow for mobile */}
-                    {i < 6 && (
-                      <div className="lg:hidden absolute -bottom-8 left-1/2 -translate-x-1/2">
-                        <ArrowRight className="h-4 w-4 text-muted-foreground/30 rotate-90" />
-                      </div>
-                    )}
-                    {/* Arrow for desktop */}
-                    {i < 6 && (
-                      <div className="hidden lg:block absolute -right-6 top-1/2 -translate-y-1/2">
-                        <ArrowRight className="h-4 w-4 text-muted-foreground/20" />
-                      </div>
-                    )}
+                <div key={i} className="relative group">
+                  {/* The Box */}
+                  <div className="p-6 rounded-3xl bg-white border border-border/40 shadow-sm transition-all duration-500 hover:shadow-md hover:border-primary/20 flex flex-col gap-3 min-h-[140px] relative z-10">
+                    <span className="text-[10px] font-bold font-headline text-primary/40 uppercase tracking-widest block">{i + 1}</span>
+                    <div className="space-y-1">
+                      <h4 className="text-sm font-bold font-headline text-foreground leading-tight">{step.title}</h4>
+                      <p className="text-xs font-light text-muted-foreground leading-relaxed">{step.detail}</p>
+                    </div>
                   </div>
-                  <div className="max-w-[120px]">
-                    <p className="text-sm font-bold font-headline text-foreground leading-snug">{step}</p>
-                  </div>
+
+                  {/* The Connector (Arrows) */}
+                  {i < 6 && (
+                    <div className="hidden lg:flex absolute -right-4 top-1/2 -translate-y-1/2 z-20 pointer-events-none">
+                      <ChevronRight className="h-4 w-4 text-primary/20" />
+                    </div>
+                  )}
                 </div>
               ))}
             </div>
