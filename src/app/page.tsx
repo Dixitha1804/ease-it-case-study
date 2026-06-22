@@ -25,20 +25,8 @@ export default function EaseItCaseStudy() {
       {/* Hero Section */}
       <section className="relative pt-48 pb-24 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          {/* Mockup on the Left */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-start order-2 lg:order-1">
-            <div className="relative w-full max-w-[280px]">
-              <MockupDevice 
-                src={images[0].imageUrl} 
-                alt={images[0].description} 
-                hint={images[0].imageHint}
-                className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
-              />
-            </div>
-          </div>
-
-          {/* Text on the Right */}
-          <div className="lg:col-span-7 space-y-16 order-1 lg:order-2">
+          {/* Text on the Left */}
+          <div className="lg:col-span-7 space-y-16">
             <div className="space-y-12">
               <div className="space-y-2">
                 <h1 className="font-headline text-7xl md:text-9xl font-semibold tracking-tighter text-foreground lowercase leading-none">
@@ -79,13 +67,26 @@ export default function EaseItCaseStudy() {
               </div>
             </div>
           </div>
+
+          {/* Mockup on the Right */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+            <div className="relative w-full max-w-[280px]">
+              <MockupDevice 
+                src={images[0].imageUrl} 
+                alt={images[0].description} 
+                hint={images[0].imageHint}
+                className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
+              />
+            </div>
+          </div>
         </div>
       </section>
 
       {/* Overview Section */}
       <section id="overview" className="section-padding bg-transparent relative z-10 border-y border-border/10">
-        <div className="max-w-5xl mx-auto">
-          <h2 className="font-headline text-4xl md:text-6xl font-bold mb-16 text-foreground leading-[1.2] tracking-tight">
+        <div className="max-w-5xl mx-auto space-y-10">
+          <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">The Overview</Badge>
+          <h2 className="font-headline text-4xl md:text-6xl font-bold text-foreground leading-[1.2] tracking-tight">
             A safe space to share stories, find inspiration, and protect your peace.
           </h2>
           <div className="space-y-10 text-xl md:text-2xl font-light leading-relaxed text-muted-foreground max-w-4xl">
