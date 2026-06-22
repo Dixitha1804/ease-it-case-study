@@ -5,7 +5,6 @@ import { PolishingTool } from '@/components/case-study/PolishingTool';
 import { FloatingNav } from '@/components/case-study/FloatingNav';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { ArrowRight, Quote, ChevronRight } from 'lucide-react';
 
 export default function EaseItCaseStudy() {
@@ -22,7 +21,7 @@ export default function EaseItCaseStudy() {
 
       <FloatingNav />
       
-      {/* Hero Section */}
+      {/* Hero Section - Mockup on Left, ease it smaller */}
       <section className="relative pt-48 pb-24 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Mockup on the Left */}
@@ -145,7 +144,7 @@ export default function EaseItCaseStudy() {
             <div className="relative z-10 space-y-12">
               <h3 className="font-headline text-[10px] uppercase tracking-[0.4em] font-bold text-primary">Opportunity</h3>
               <p className="font-headline text-3xl md:text-5xl font-bold leading-[1.1] tracking-tight text-foreground max-w-4xl">
-                A missing middle between <span className="text-primary/60">private reflection</span> and <span className="text-primary/60">guided conversations</span>.
+                A missing middle between <span className="text-primary/60 text-primary">private reflection</span> and <span className="text-primary/60 text-primary">guided conversations</span>.
               </p>
               
               <div className="pt-16 border-t border-border/10 flex items-center justify-between gap-8">
@@ -262,7 +261,7 @@ export default function EaseItCaseStudy() {
             </div>
           </div>
 
-          <div className="pt-8 text-center">
+          <div className="pt-8 text-center border-t border-border/10">
             <p className="text-xl md:text-2xl font-light italic text-muted-foreground">
               "These principles guided every interaction decision"
             </p>
@@ -273,7 +272,7 @@ export default function EaseItCaseStudy() {
       {/* Core User Flow Section */}
       <section id="flow" className="section-padding bg-transparent relative z-10 border-b border-border/10">
         <div className="max-w-7xl mx-auto space-y-24">
-          <div className="space-y-10 text-center md:text-left">
+          <div className="space-y-10">
             <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Core User Flow</Badge>
             <h2 className="font-headline text-4xl md:text-6xl font-bold leading-[1.2] tracking-tight text-foreground">
               A journey from private reflection <br className="hidden md:block" />
@@ -313,7 +312,7 @@ export default function EaseItCaseStudy() {
             </div>
           </div>
           
-          <div className="pt-8 text-center">
+          <div className="pt-8 text-center border-t border-border/10">
             <p className="text-xl md:text-2xl font-light italic text-muted-foreground">
               "Designed for conscious, intentional sharing."
             </p>
@@ -321,9 +320,95 @@ export default function EaseItCaseStudy() {
         </div>
       </section>
 
+      {/* Design Decisions Section */}
+      <section id="decisions" className="section-padding bg-transparent relative z-10 border-b border-border/10">
+        <div className="max-w-7xl mx-auto space-y-24">
+          <div className="space-y-10">
+            <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Design Decisions</Badge>
+            <h2 className="font-headline text-4xl md:text-6xl font-bold leading-[1.2] tracking-tight text-foreground max-w-4xl">
+              These decisions define how <span className="text-primary">ease it</span> removes emotional pressure and creates a safe space for expression and connection.
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {/* Decision 1 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-6 hover:shadow-md transition-all duration-500 group flex flex-col">
+              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">01. Identity</div>
+              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Anonymous Identity System</h3>
+              <p className="text-lg font-light leading-relaxed text-muted-foreground flex-1">
+                No face photos or follower counts. Users are represented through “Auras” and “Journey Following” instead of social identity.
+              </p>
+              <div className="pt-6 border-t border-border/10">
+                <p className="text-sm font-medium text-primary/80">👉 Reduces identity pressure and comparison culture</p>
+              </div>
+            </div>
+
+            {/* Decision 2 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-6 hover:shadow-md transition-all duration-500 group flex flex-col">
+              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">02. Validation</div>
+              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Support Over Validation</h3>
+              <p className="text-lg font-light leading-relaxed text-muted-foreground flex-1">
+                Reactions are replaced with “Hugs.” No likes, rankings, or engagement hierarchy.
+              </p>
+              <div className="pt-6 border-t border-border/10">
+                <p className="text-sm font-medium text-primary/80">👉 Shifts focus from validation to emotional acknowledgment</p>
+              </div>
+            </div>
+
+            {/* Decision 3 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-6 hover:shadow-md transition-all duration-500 group flex flex-col">
+              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">03. Control</div>
+              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">User-Controlled Expression</h3>
+              <p className="text-lg font-light leading-relaxed text-muted-foreground flex-1">
+                Users can turn comments on/off per post or choose “just be heard” mode.
+              </p>
+              <div className="pt-6 border-t border-border/10">
+                <p className="text-sm font-medium text-primary/80">👉 Gives full control over emotional exposure and vulnerability</p>
+              </div>
+            </div>
+
+            {/* Decision 4 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-6 hover:shadow-md transition-all duration-500 group flex flex-col">
+              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">04. Safety</div>
+              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Safety Before Sharing</h3>
+              <p className="text-lg font-light leading-relaxed text-muted-foreground flex-1">
+                Sensitive content tagging before posting + viewer-side content filters.
+              </p>
+              <div className="pt-6 border-t border-border/10">
+                <p className="text-sm font-medium text-primary/80">👉 Prevents emotional triggering in community spaces</p>
+              </div>
+            </div>
+
+            {/* Decision 5 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-6 hover:shadow-md transition-all duration-500 group flex flex-col">
+              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">05. Flow</div>
+              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Emotion-First Reflection Flow</h3>
+              <p className="text-lg font-light leading-relaxed text-muted-foreground flex-1">
+                Users select their emotion before writing, with a flexible journaling space and review step.
+              </p>
+              <div className="pt-6 border-t border-border/10">
+                <p className="text-sm font-medium text-primary/80">👉 Reduces blank-page anxiety and emotional overwhelm</p>
+              </div>
+            </div>
+
+            {/* Decision 6 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-6 hover:shadow-md transition-all duration-500 group flex flex-col">
+              <div className="text-[10px] font-bold text-primary/40 uppercase tracking-widest">06. Moderation</div>
+              <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Frictionless Moderation</h3>
+              <p className="text-lg font-light leading-relaxed text-muted-foreground flex-1">
+                Simple 3-step reporting with immediate action, no long forms.
+              </p>
+              <div className="pt-6 border-t border-border/10">
+                <p className="text-sm font-medium text-primary/80">👉 Protects users without adding stress during distress</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Chapters */}
       <div id="chapters" className="bg-transparent relative z-10">
-        <section className="section-padding border-t border-border/10">
+        <section className="section-padding">
           <div className="max-w-7xl mx-auto space-y-64">
             
             {/* Chapter 1 */}
