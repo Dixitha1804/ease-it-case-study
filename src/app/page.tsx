@@ -40,7 +40,7 @@ export default function EaseItCaseStudy() {
           <div className="lg:col-span-7 space-y-16 order-1 lg:order-2">
             <div className="space-y-12">
               <div className="space-y-2">
-                <h1 className="font-headline text-5xl md:text-7xl font-semibold tracking-tight text-foreground lowercase">
+                <h1 className="font-headline text-7xl md:text-9xl font-semibold tracking-tighter text-foreground lowercase leading-none">
                   ease it
                 </h1>
               </div>
