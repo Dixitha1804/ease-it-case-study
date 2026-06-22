@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'ease it | Product Design Case Study',
-  description: 'Designing a wellbeing ecosystem where reflection stays personal while support stays human.',
+  description: 'A safe space for your thoughts, feelings, and moments.',
 };
 
 export default function RootLayout({
