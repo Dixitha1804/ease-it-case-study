@@ -450,34 +450,32 @@ export default function EaseItCaseStudy() {
 
             {/* Identity & Auras */}
             <div className="lg:col-span-7 space-y-12">
-              <div className="relative aspect-[16/10] rounded-[4rem] overflow-hidden bg-foreground shadow-2xl group">
-                {/* Simulated Aura Background */}
-                <div className="absolute inset-0 bg-gradient-to-br from-[#277ED3]/20 via-transparent to-primary/10" />
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-[#277ED3]/30 blur-[100px] rounded-full animate-drift" />
-                <div className="absolute top-1/3 right-1/4 w-48 h-48 bg-purple-500/20 blur-[80px] rounded-full animate-drift-slow" />
+              <div className="relative aspect-[16/10] rounded-[4rem] overflow-hidden bg-white border border-border/40 shadow-xl group">
+                {/* Aura Visual Box */}
+                <div className="absolute inset-0 bg-[#FDFBF7]" />
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 bg-gradient-to-br from-[#277ED3] to-[#4E88CB] blur-[80px] rounded-full animate-drift opacity-60" />
                 
-                <div className="relative z-10 h-full flex flex-col items-center justify-center p-12 text-center space-y-8">
-                  <p className="text-[10px] uppercase tracking-[0.4em] font-bold text-white/40">Visual Identity</p>
-                  <h3 className="text-4xl md:text-5xl font-bold text-white tracking-tight leading-tight">
-                    Aura Gradients <br />
-                    for Identity
+                <div className="relative z-10 h-full flex flex-col items-center justify-center p-12 text-center space-y-6">
+                  <p className="text-[10px] uppercase tracking-[0.4em] font-bold text-primary/40">Identity System</p>
+                  <h3 className="text-3xl md:text-5xl font-bold text-foreground tracking-tight leading-tight">
+                    Auras for Identity
                   </h3>
-                  <p className="text-lg font-light text-white/60 max-w-md">
-                    Instead of personal photos, users are represented by dynamic, generative auras that reflect their unique emotional journey.
+                  <p className="text-lg font-light text-muted-foreground max-w-md">
+                    The <span className="text-primary font-medium italic">Art of Expression</span>. Instead of personal photos, users choose dynamic, generative auras that reflect their unique emotional journey.
                   </p>
                 </div>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div className="p-8 rounded-[3rem] border border-border/40 bg-white space-y-4">
-                  <p className="text-sm font-bold text-primary italic">Typography</p>
-                  <p className="text-2xl font-headline font-semibold">Poppins & Inter</p>
-                  <p className="text-sm text-muted-foreground">Elegant headlines paired with legible body text for a premium reading experience.</p>
+                  <p className="text-[10px] uppercase tracking-widest font-bold text-primary opacity-60">Headlines</p>
+                  <p className="text-2xl font-headline font-semibold">Poppins</p>
+                  <p className="text-sm text-muted-foreground">Sophisticated, warm, and approachable geometry.</p>
                 </div>
                 <div className="p-8 rounded-[3rem] border border-border/40 bg-white space-y-4">
-                  <p className="text-sm font-bold text-primary italic">Iconography</p>
-                  <p className="text-2xl font-headline font-semibold">Soft & Rounded</p>
-                  <p className="text-sm text-muted-foreground">Custom soft-blue icons that feel human and approachable, never clinical.</p>
+                  <p className="text-[10px] uppercase tracking-widest font-bold text-primary opacity-60">Body Text</p>
+                  <p className="text-2xl font-body font-medium">Work Sans</p>
+                  <p className="text-sm text-muted-foreground">Highly legible, professional, and contemporary.</p>
                 </div>
               </div>
             </div>
