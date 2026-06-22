@@ -24,7 +24,7 @@ export default function EaseItCaseStudy() {
       {/* Hero Section */}
       <section className="relative pt-48 pb-24 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          {/* Mockup on the Left (Swapped from right) */}
+          {/* Mockup on the Left */}
           <div className="lg:col-span-5 flex justify-center lg:justify-start order-2 lg:order-1">
             <div className="relative w-full max-w-[280px]">
               <MockupDevice 
@@ -36,11 +36,11 @@ export default function EaseItCaseStudy() {
             </div>
           </div>
 
-          {/* Text on the Right (Swapped from left) */}
+          {/* Text on the Right */}
           <div className="lg:col-span-7 space-y-16 order-1 lg:order-2">
             <div className="space-y-12">
               <div className="space-y-2">
-                <h1 className="font-headline text-2xl md:text-3xl font-medium tracking-tight text-foreground lowercase">
+                <h1 className="font-headline text-5xl md:text-7xl font-semibold tracking-tight text-foreground lowercase">
                   ease it
                 </h1>
               </div>
