@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-phone",
+      "description": "Floating phone mockup showing the Ease It community feed",
+      "imageUrl": "https://picsum.photos/seed/easeit-hero/800/1600",
+      "imageHint": "mobile app community feed"
+    },
+    {
+      "id": "aura-mockup",
+      "description": "User profile showing the unique aura generator",
+      "imageUrl": "https://picsum.photos/seed/aura/800/1600",
+      "imageHint": "abstract colorful aura"
+    },
+    {
+      "id": "emotion-picker",
+      "description": "Minimalist emotion selection interface",
+      "imageUrl": "https://picsum.photos/seed/emotion/800/1600",
+      "imageHint": "minimalist interface elements"
+    },
+    {
+      "id": "reflection-calendar",
+      "description": "Circular reflection calendar showing habit progress",
+      "imageUrl": "https://picsum.photos/seed/calendar/800/1600",
+      "imageHint": "abstract geometric patterns"
+    },
+    {
+      "id": "journal-mockup",
+      "description": "Clean personal journaling interface",
+      "imageUrl": "https://picsum.photos/seed/journal/800/1600",
+      "imageHint": "minimalist typography interface"
+    }
+  ]
 }
