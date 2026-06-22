@@ -25,7 +25,7 @@ export default function EaseItCaseStudy() {
       {/* Hero Section */}
       <section className="relative pt-48 pb-24 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          {/* Text on the Left */}
+          {/* Text Content */}
           <div className="lg:col-span-7 space-y-16">
             <div className="space-y-12">
               <div className="space-y-2">
@@ -146,12 +146,12 @@ export default function EaseItCaseStudy() {
             <div className="relative z-10 space-y-12">
               <h3 className="font-headline text-[10px] uppercase tracking-[0.4em] font-bold text-primary">Opportunity</h3>
               <p className="font-headline text-3xl md:text-5xl font-bold leading-[1.1] tracking-tight text-foreground max-w-4xl">
-                There is a missing middle space between <span className="text-primary/60">private reflection</span> and <span className="text-primary/60">meaningful human connection</span>.
+                A missing middle between <span className="text-primary/60">private reflection</span> and <span className="text-primary/60">guided conversations</span>.
               </p>
               
               <div className="pt-16 border-t border-border/10 flex items-center justify-between gap-8">
                 <p className="font-headline text-4xl md:text-7xl font-bold lowercase tracking-tighter">
-                  EZIT <span className="text-muted-foreground font-light text-lg md:text-2xl uppercase font-body tracking-[0.3em] ml-4">fills this gap.</span>
+                  ease it <span className="text-muted-foreground font-light text-lg md:text-2xl uppercase font-body tracking-[0.3em] ml-4">fills this gap.</span>
                 </p>
                 <div className="hidden md:block h-px flex-1 bg-border/20" />
               </div>
