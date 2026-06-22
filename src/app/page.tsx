@@ -65,16 +65,16 @@ export default function EaseItCaseStudy() {
                 <p className="text-lg font-medium">Product Designer</p>
               </div>
               <div>
-                <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Timeline</p>
-                <p className="text-lg font-medium">6 weeks</p>
+                <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Duration</p>
+                <p className="text-lg font-medium">4 weeks</p>
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Platform</p>
-                <p className="text-lg font-medium">iOS & Android</p>
+                <p className="text-lg font-medium">Mobile App</p>
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4 opacity-60">Focus</p>
-                <p className="text-lg font-medium">Wellbeing</p>
+                <p className="text-lg font-medium leading-tight">Mental Wellbeing · Community · Emotional Safety</p>
               </div>
             </div>
           </div>
