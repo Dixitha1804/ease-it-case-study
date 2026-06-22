@@ -15,7 +15,7 @@ export function MockupDevice({ src, alt, className, hint }: MockupDeviceProps) {
         {/* Phone Case Frame */}
         <div className="relative aspect-[9/18.5] rounded-[3.5rem] border-[10px] border-[#121212] bg-[#121212] shadow-[0_50px_100px_-20px_rgba(0,0,0,0.3)] overflow-hidden">
           {/* Screen Content Container */}
-          <div className="absolute inset-0 overflow-hidden rounded-[2.8rem] bg-white">
+          <div className="absolute inset-0 overflow-hidden rounded-[2.8rem] bg-black">
             <div className="relative w-full h-full">
               <Image
                 src={src}
@@ -24,11 +24,12 @@ export function MockupDevice({ src, alt, className, hint }: MockupDeviceProps) {
                 className="object-cover"
                 data-ai-hint={hint}
                 priority
+                unoptimized
                 sizes="(max-width: 768px) 100vw, 320px"
               />
               
               {/* Mock App Content Shine */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-black/10 via-white/5 to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-black/10 via-white/5 to-transparent pointer-events-none z-10" />
               
               {/* Dynamic Island */}
               <div className="absolute top-4 left-1/2 -translate-x-1/2 w-20 h-5 bg-[#121212] rounded-full z-20" />
