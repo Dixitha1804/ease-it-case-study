@@ -7,23 +7,27 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { ArrowRight } from 'lucide-react';
-import { cn } from '@/lib/utils';
 
 export default function EaseItCaseStudy() {
   const images = PlaceHolderImages;
 
   return (
-    <main className="min-h-screen bg-background selection:bg-primary/10">
+    <main className="min-h-screen bg-background selection:bg-primary/10 relative">
+      {/* Background Cloud Gradients */}
+      <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
+        <div className="absolute top-[-10%] left-[-10%] w-[60vw] h-[60vw] bg-[#4E88CB]/5 blur-[120px] rounded-full animate-drift" />
+        <div className="absolute top-[20%] right-[-15%] w-[50vw] h-[50vw] bg-primary/5 blur-[150px] rounded-full animate-drift-slow" />
+        <div className="absolute bottom-[-10%] left-[20%] w-[40vw] h-[40vw] bg-[#4E88CB]/10 blur-[130px] rounded-full animate-drift" />
+        <div className="absolute top-[40%] left-[40%] w-[30vw] h-[30vw] bg-accent/5 blur-[100px] rounded-full animate-drift-slow" />
+      </div>
+
       <FloatingNav />
       
       {/* Hero Section */}
-      <section className="relative pt-40 pb-20 px-6 md:px-[8vw] overflow-hidden min-h-[90vh] flex flex-col justify-center">
-        <div className="absolute top-[20%] left-[-10%] w-[40vw] h-[40vw] bg-primary/5 blur-[120px] rounded-full pointer-events-none" />
-        <div className="absolute bottom-0 right-0 w-[50vw] h-[50vw] bg-accent/10 blur-[150px] rounded-full pointer-events-none" />
-        
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-          <div className="lg:col-span-7 space-y-8">
-            <div className="space-y-6">
+      <section className="relative pt-40 pb-20 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="lg:col-span-7 space-y-12">
+            <div className="space-y-8">
               <h1 className="font-headline text-8xl md:text-[9.5rem] font-medium leading-[0.85] tracking-tighter text-foreground lowercase">
                 ease it
               </h1>
@@ -73,7 +77,7 @@ export default function EaseItCaseStudy() {
       </section>
 
       {/* Philosophy Section */}
-      <section id="why" className="section-padding bg-card border-y border-border/30">
+      <section id="why" className="section-padding bg-transparent relative z-10 border-y border-border/10 backdrop-blur-[2px]">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-headline text-5xl md:text-7xl font-bold mb-16 text-foreground leading-tight tracking-tight">
             Witnessing, not advising.
@@ -93,7 +97,7 @@ export default function EaseItCaseStudy() {
       </section>
 
       {/* Problem Definition */}
-      <section className="section-padding bg-background">
+      <section className="section-padding bg-transparent relative z-10">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-32">
             <span className="text-primary font-medium tracking-[0.2em] text-[10px] uppercase mb-6 block font-body">The Context</span>
@@ -128,8 +132,8 @@ export default function EaseItCaseStudy() {
       </section>
 
       {/* Chapters of Design Decisions */}
-      <div id="chapters" className="bg-background">
-        <section className="section-padding border-t border-border/30">
+      <div id="chapters" className="bg-transparent relative z-10">
+        <section className="section-padding border-t border-border/10">
           <div className="max-w-7xl mx-auto space-y-64">
             
             {/* Chapter 1 */}
@@ -168,14 +172,14 @@ export default function EaseItCaseStudy() {
       </div>
 
       {/* Paradigm Comparison */}
-      <section id="final" className="section-padding bg-card">
+      <section id="final" className="section-padding bg-transparent relative z-10 backdrop-blur-[1px]">
         <div className="max-w-5xl mx-auto">
           <div className="mb-24 text-center">
             <h2 className="font-headline text-5xl md:text-7xl font-bold mb-6 tracking-tight">Shifting the Paradigm</h2>
             <p className="text-muted-foreground font-light text-xl font-body">Reimagining social interactions for emotional safety.</p>
           </div>
           
-          <div className="overflow-hidden rounded-[3rem] shadow-xl border border-border/20 bg-white">
+          <div className="overflow-hidden rounded-[3rem] shadow-xl border border-border/20 bg-white/80 backdrop-blur-md">
             <Table>
               <TableHeader className="bg-muted/30">
                 <TableRow>
@@ -204,10 +208,12 @@ export default function EaseItCaseStudy() {
       </section>
 
       {/* Experimental Tooling */}
-      <PolishingTool />
+      <div className="relative z-10">
+        <PolishingTool />
+      </div>
 
       {/* Reflection & Closing */}
-      <section id="learnings" className="section-padding bg-foreground text-background">
+      <section id="learnings" className="section-padding bg-foreground text-background relative z-10">
         <div className="max-w-4xl mx-auto space-y-20">
           <h2 className="font-headline text-6xl md:text-9xl font-bold opacity-90 tracking-tighter">Reflection.</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-20">
@@ -234,7 +240,7 @@ export default function EaseItCaseStudy() {
       </section>
 
       {/* Footer */}
-      <footer className="py-20 px-6 border-t border-border/30 bg-background text-center font-body">
+      <footer className="py-20 px-6 border-t border-border/10 bg-background text-center font-body relative z-10">
         <div className="flex justify-center gap-16 text-[10px] uppercase tracking-[0.3em] font-bold text-muted-foreground">
           <a href="#" className="hover:text-primary transition-colors">Portfolio</a>
           <a href="#" className="hover:text-primary transition-colors">LinkedIn</a>

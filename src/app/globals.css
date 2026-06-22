@@ -4,24 +4,24 @@
 
 @layer base {
   :root {
-    --background: 40 31% 96%; /* #F8F5EF */
+    --background: 210 20% 98%; /* Slightly blue-tinted white for a cleaner look */
     --foreground: 0 0% 10%; /* Near Black */
-    --card: 40 31% 98%;
+    --card: 0 0% 100%;
     --card-foreground: 0 0% 10%;
-    --popover: 40 31% 98%;
+    --popover: 0 0% 100%;
     --popover-foreground: 0 0% 10%;
     --primary: 212 51% 41%; /* #34659F */
     --primary-foreground: 0 0% 100%;
     --secondary: 212 35% 92%; /* Very light blue */
     --secondary-foreground: 212 51% 20%;
-    --muted: 40 10% 90%;
+    --muted: 210 20% 95%;
     --muted-foreground: 0 0% 40%;
     --accent: 212 35% 92%;
     --accent-foreground: 212 51% 41%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 40 15% 85%;
-    --input: 40 15% 85%;
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
     --ring: 212 51% 41%;
     --radius: 1rem;
     --brand-blue: 212 56% 55%; /* #4E88CB */
@@ -79,4 +79,19 @@
 /* Brand Blue Class */
 .text-brand-blue {
   color: #4E88CB;
+}
+
+@keyframes drift {
+  0% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.9); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+.animate-drift {
+  animation: drift 20s ease-in-out infinite;
+}
+
+.animate-drift-slow {
+  animation: drift 30s ease-in-out infinite reverse;
 }
