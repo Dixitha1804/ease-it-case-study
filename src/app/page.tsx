@@ -1,3 +1,4 @@
+
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';
@@ -497,32 +498,23 @@ export default function EaseItCaseStudy() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 items-start">
-            <div className="flex justify-center">
-              <MockupDevice 
-                src={images.find(img => img.id === 'aura-mockup')?.imageUrl || ''} 
-                alt="Aura Identity" 
-                hint="aura screen"
-                animate={false}
-              />
-            </div>
-            
-            <div className="flex justify-center">
-              <MockupDevice 
-                src={images.find(img => img.id === 'journal-mockup')?.imageUrl || ''} 
-                alt="Journal Interface" 
-                hint="journal screen"
-                animate={false}
-              />
-            </div>
-
-            <div className="flex justify-center">
-              <MockupDevice 
-                src={images.find(img => img.id === 'emotion-picker')?.imageUrl || ''} 
-                alt="Emotion Picker" 
-                hint="emotion screen"
-                animate={false}
-              />
-            </div>
+            {[
+              'aura-mockup',
+              'journal-mockup',
+              'emotion-picker',
+              'reflection-calendar',
+              'safety-settings',
+              'community-feed'
+            ].map((id, index) => (
+              <div key={id} className="flex justify-center">
+                <MockupDevice 
+                  src={images.find(img => img.id === id)?.imageUrl || ''} 
+                  alt={`Product Screen ${index + 1}`} 
+                  animate={false}
+                  className="rotate-x-0 rotate-y-0"
+                />
+              </div>
+            ))}
           </div>
         </div>
       </section>

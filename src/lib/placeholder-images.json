@@ -29,6 +29,18 @@
       "description": "Clean personal journaling interface",
       "imageUrl": "https://picsum.photos/seed/journal/800/1600",
       "imageHint": "minimalist typography interface"
+    },
+    {
+      "id": "safety-settings",
+      "description": "Emotional safety boundaries and filter settings",
+      "imageUrl": "https://picsum.photos/seed/safety/800/1600",
+      "imageHint": "safety toggle interface"
+    },
+    {
+      "id": "community-feed",
+      "description": "Supportive community feed with hugs and shared stories",
+      "imageUrl": "https://picsum.photos/seed/community/800/1600",
+      "imageHint": "community story feed"
     }
   ]
 }
