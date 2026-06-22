@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent } from '@/components/ui/card';
 import { generatePolishedCaseStudyCopy } from '@/ai/flows/generate-polished-case-study-copy';
-import { Sparkles, Loader2, RotateCcw } from 'lucide-react';
+import { Sparkles, Loader2, RotateCcw, Quote } from 'lucide-react';
 
 export function PolishingTool() {
   const [input, setInput] = useState('');
@@ -26,46 +26,78 @@ export function PolishingTool() {
   };
 
   return (
-    <section className="section-padding bg-secondary/30">
-      <div className="max-w-4xl mx-auto">
-        <div className="mb-12 text-center">
-          <span className="text-primary font-medium tracking-widest text-xs uppercase mb-4 block">Process Tooling</span>
-          <h2 className="font-headline text-4xl md:text-5xl mb-6">Polishing the Narrative</h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto font-light leading-relaxed">
-            As a designer, I built internal tools to help refine raw insights into editorial storytelling. Try the polishing engine below.
+    <section className="section-padding bg-secondary/10 relative overflow-hidden">
+      <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/[0.02] -skew-x-12 transform origin-top-right pointer-events-none" />
+      
+      <div className="max-w-5xl mx-auto relative z-10">
+        <div className="mb-20 text-center">
+          <span className="text-primary font-bold tracking-[0.3em] text-[10px] uppercase mb-6 block">Internal Lab</span>
+          <h2 className="font-headline text-5xl md:text-7xl mb-8">Polishing the Narrative</h2>
+          <p className="text-muted-foreground text-xl max-w-2xl mx-auto font-light leading-relaxed">
+            As a designer, I leverage custom AI engines to refine raw field notes into compelling editorial narratives. Try the experimental engine below.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
-          <div className="space-y-4">
-            <label className="text-sm font-medium text-foreground/70 ml-1">Raw Design Notes</label>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
+          <div className="space-y-6 flex flex-col">
+            <div className="flex items-center justify-between px-2">
+              <label className="text-[10px] uppercase tracking-widest font-bold text-foreground/40">Raw Insight Notes</label>
+              <span className="text-[10px] font-medium text-primary/60">Ready for refinement</span>
+            </div>
             <Textarea
-              placeholder="e.g., I replaced likes with hugs because I want users to feel supported instead of judged. Traditional metrics make people anxious."
-              className="min-h-[200px] bg-background/50 border-foreground/10 focus:ring-primary/20"
+              placeholder="e.g., I changed how likes work. Instead of public numbers, I used hugs that are private. This helps stop people from feeling like they are in a competition."
+              className="flex-1 min-h-[280px] bg-white/50 backdrop-blur-sm border-border/40 focus:ring-primary/10 rounded-[2rem] p-8 text-lg font-light resize-none transition-all focus:bg-white"
               value={input}
               onChange={(e) => setInput(e.target.value)}
             />
             <Button 
               onClick={handlePolish} 
               disabled={isLoading || !input}
-              className="w-full bg-primary hover:bg-primary/90 text-white py-6"
+              className="w-full bg-primary hover:bg-primary/95 text-white py-8 rounded-full text-sm font-bold uppercase tracking-widest transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-[0.98]"
             >
-              {isLoading ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Sparkles className="mr-2 h-4 w-4" />}
-              Refine Insight
+              {isLoading ? (
+                <>
+                  <Loader2 className="mr-3 h-5 w-5 animate-spin" />
+                  Analyzing context...
+                </>
+              ) : (
+                <>
+                  <Sparkles className="mr-3 h-5 w-5" />
+                  Polish Editorial Copy
+                </>
+              )}
             </Button>
           </div>
 
-          <div className="space-y-4 h-full">
-            <label className="text-sm font-medium text-foreground/70 ml-1">Editorial Copy</label>
-            <Card className="min-h-[200px] bg-white border-none shadow-sm flex flex-col">
-              <CardContent className="p-6 flex-1 italic text-foreground/80 leading-relaxed font-light">
-                {output || "Polished output will appear here..."}
+          <div className="space-y-6 flex flex-col h-full">
+            <div className="flex items-center justify-between px-2">
+              <label className="text-[10px] uppercase tracking-widest font-bold text-foreground/40">Editorial Output</label>
+              {output && <span className="text-[10px] font-medium text-primary/60 animate-pulse">Generated by Genkit</span>}
+            </div>
+            <Card className="flex-1 bg-white border-none shadow-sm rounded-[2.5rem] flex flex-col overflow-hidden relative group">
+              <CardContent className="p-10 flex-1 italic text-foreground/80 leading-relaxed font-light text-xl md:text-2xl flex flex-col justify-center min-h-[280px]">
+                {output ? (
+                  <div className="space-y-6 animate-fade-in-up">
+                    <Quote className="h-8 w-8 text-primary/20 mb-2" />
+                    <p>{output}</p>
+                  </div>
+                ) : (
+                  <div className="text-center space-y-4 opacity-30">
+                    <Sparkles className="h-10 w-10 mx-auto mb-2 text-primary/40" />
+                    <p className="text-lg">Refined narrative will appear here.</p>
+                  </div>
+                )}
               </CardContent>
               {output && (
-                <div className="p-4 border-t border-muted/20 bg-muted/5 flex justify-end">
-                  <Button variant="ghost" size="sm" onClick={() => setOutput('')}>
-                    <RotateCcw className="h-4 w-4 mr-2" />
-                    Reset
+                <div className="p-6 border-t border-border/10 bg-muted/5 flex justify-end">
+                  <Button 
+                    variant="ghost" 
+                    size="sm" 
+                    onClick={() => setOutput('')}
+                    className="text-[10px] uppercase tracking-widest font-bold text-muted-foreground hover:text-primary"
+                  >
+                    <RotateCcw className="h-3 w-3 mr-2" />
+                    Reset Engine
                   </Button>
                 </div>
               )}
