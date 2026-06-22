@@ -91,7 +91,7 @@ export default function EaseItCaseStudy() {
           </h2>
           <div className="space-y-10 text-xl md:text-2xl font-light leading-relaxed text-muted-foreground max-w-4xl">
             <p>
-              <strong className="font-semibold text-foreground italic">ease it</strong> is a wellbeing platform where users can privately reflect, anonymously share their stories, and find support without compromising their peace.
+              <strong className="font-bold text-foreground">ease it</strong> is a wellbeing platform where users can privately reflect, anonymously share their stories, and find support without compromising their peace.
             </p>
           </div>
         </div>
@@ -154,6 +154,59 @@ export default function EaseItCaseStudy() {
                   ease it <span className="text-muted-foreground font-light text-lg md:text-2xl uppercase font-body tracking-[0.3em] ml-4">fills this gap.</span>
                 </p>
                 <div className="hidden md:block h-px flex-1 bg-border/20" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Design Principles Section */}
+      <section id="principles" className="section-padding bg-transparent relative z-10 border-b border-border/10">
+        <div className="max-w-5xl mx-auto space-y-24">
+          <div className="space-y-10">
+            <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Design Principles</Badge>
+            <h2 className="font-headline text-4xl md:text-6xl font-bold leading-[1.2] tracking-tight text-foreground">
+              The core principles that shaped every design decision
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Principle 1 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-8 hover:shadow-md transition-all duration-500 group">
+              <div className="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+                <span className="text-primary font-bold font-headline text-sm">01</span>
+              </div>
+              <div className="space-y-4">
+                <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Human Support Over Validation</h3>
+                <p className="text-lg font-light leading-relaxed text-muted-foreground">
+                  People often just need to feel heard. Interactions focus on empathy and support, not comparison or popularity.
+                </p>
+              </div>
+            </div>
+
+            {/* Principle 2 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-8 hover:shadow-md transition-all duration-500 group">
+              <div className="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+                <span className="text-primary font-bold font-headline text-sm">02</span>
+              </div>
+              <div className="space-y-4">
+                <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">Anonymous Self-Expression</h3>
+                <p className="text-lg font-light leading-relaxed text-muted-foreground">
+                  Users can express themselves freely without revealing personal identity, ensuring comfort and openness.
+                </p>
+              </div>
+            </div>
+
+            {/* Principle 3 */}
+            <div className="p-10 rounded-[3rem] bg-white border border-border/40 shadow-sm space-y-8 hover:shadow-md transition-all duration-500 group">
+              <div className="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+                <span className="text-primary font-bold font-headline text-sm">03</span>
+              </div>
+              <div className="space-y-4">
+                <h3 className="text-2xl font-bold font-headline leading-tight text-foreground">User-Controlled Experience</h3>
+                <p className="text-lg font-light leading-relaxed text-muted-foreground">
+                  Every choice stays with the user, from private reflection to sharing and interaction preferences.
+                </p>
               </div>
             </div>
           </div>
