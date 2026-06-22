@@ -14,22 +14,25 @@ export function MockupDevice({ src, alt, className, hint }: MockupDeviceProps) {
       <div className="relative preserve-3d animate-float-tilt transition-transform duration-700">
         {/* Phone Case Frame */}
         <div className="relative aspect-[9/18.5] rounded-[3.5rem] border-[10px] border-[#121212] bg-[#121212] shadow-[0_50px_100px_-20px_rgba(0,0,0,0.3)] overflow-hidden">
-          {/* Screen */}
-          <div className="h-full w-full overflow-hidden rounded-[2.8rem] bg-white relative">
-            <Image
-              src={src}
-              alt={alt}
-              fill
-              className="object-cover"
-              data-ai-hint={hint}
-              priority
-            />
-            
-            {/* Mock App Content Shine */}
-            <div className="absolute inset-0 bg-gradient-to-tr from-black/10 via-white/5 to-transparent pointer-events-none" />
-            
-            {/* Dynamic Island */}
-            <div className="absolute top-4 left-1/2 -translate-x-1/2 w-20 h-5 bg-[#121212] rounded-full z-20" />
+          {/* Screen Content Container */}
+          <div className="absolute inset-0 overflow-hidden rounded-[2.8rem] bg-white">
+            <div className="relative w-full h-full">
+              <Image
+                src={src}
+                alt={alt}
+                fill
+                className="object-cover"
+                data-ai-hint={hint}
+                priority
+                sizes="(max-width: 768px) 100vw, 320px"
+              />
+              
+              {/* Mock App Content Shine */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-black/10 via-white/5 to-transparent pointer-events-none" />
+              
+              {/* Dynamic Island */}
+              <div className="absolute top-4 left-1/2 -translate-x-1/2 w-20 h-5 bg-[#121212] rounded-full z-20" />
+            </div>
           </div>
           
           {/* Bezel Gloss */}

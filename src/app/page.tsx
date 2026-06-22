@@ -6,7 +6,6 @@ import { FloatingNav } from '@/components/case-study/FloatingNav';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { ArrowRight } from 'lucide-react';
 
 export default function EaseItCaseStudy() {
   const images = PlaceHolderImages;
@@ -15,13 +14,8 @@ export default function EaseItCaseStudy() {
     <main className="min-h-screen bg-background selection:bg-primary/10 relative overflow-x-hidden">
       {/* Background Cloud Gradients */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
-        {/* Top Right behind Phone */}
         <div className="absolute top-[5%] right-[-5%] w-[50vw] h-[50vw] bg-[#4E88CB]/10 blur-[140px] rounded-full animate-drift-slow" />
-        
-        {/* Bottom Left */}
         <div className="absolute bottom-[5%] left-[-10%] w-[45vw] h-[45vw] bg-[#4E88CB]/8 blur-[120px] rounded-full animate-drift" />
-        
-        {/* Middle Leftish Warmth */}
         <div className="absolute top-[35%] left-[10%] w-[35vw] h-[35vw] bg-accent/30 blur-[130px] rounded-full animate-drift-slow opacity-60" />
       </div>
 
@@ -43,9 +37,9 @@ export default function EaseItCaseStudy() {
               
               <div className="space-y-8">
                 <h2 className="font-headline text-3xl md:text-5xl font-semibold tracking-tight text-foreground/90 max-w-[600px] leading-[1.1]">
-                  Share. Connect. <span className="text-brand-blue">Breath.</span>
+                  Share. Connect. <span className="text-[#4E88CB]">Breath.</span>
                 </h2>
-                <p className="max-w-[480px] text-lg md:text-xl text-muted-foreground font-body font-light leading-relaxed">
+                <p className="max-w-[540px] text-lg md:text-[20px] text-muted-foreground font-body font-light leading-relaxed">
                   A safe space for your thoughts, feelings, and moments.
                 </p>
               </div>
