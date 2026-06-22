@@ -32,9 +32,9 @@ export function FloatingNav() {
         {/* Links */}
         <div className="hidden md:flex items-center gap-10 font-body">
           <a href="#overview" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Overview</a>
+          <a href="#insights" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Insights</a>
           <a href="#principles" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Principles</a>
           <a href="#chapters" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Chapters</a>
-          <a href="#final" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Final</a>
           <a href="#learnings" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Learnings</a>
         </div>
 

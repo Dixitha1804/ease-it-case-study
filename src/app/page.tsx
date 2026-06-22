@@ -6,7 +6,7 @@ import { FloatingNav } from '@/components/case-study/FloatingNav';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Quote } from 'lucide-react';
 
 export default function EaseItCaseStudy() {
   const images = PlaceHolderImages;
@@ -26,7 +26,7 @@ export default function EaseItCaseStudy() {
       <section className="relative pt-48 pb-24 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Mockup on the Left */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-start order-2 lg:order-1">
+          <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative w-full max-w-[280px]">
               <MockupDevice 
                 src="/images/main-screen-ease-it-1.png" 
@@ -37,7 +37,7 @@ export default function EaseItCaseStudy() {
           </div>
 
           {/* Text Content */}
-          <div className="lg:col-span-7 space-y-16 order-1 lg:order-2">
+          <div className="lg:col-span-7 space-y-16">
             <div className="space-y-12">
               <div className="space-y-2">
                 <h1 className="font-headline text-5xl md:text-7xl font-semibold tracking-tighter text-foreground lowercase mb-8">
@@ -159,6 +159,45 @@ export default function EaseItCaseStudy() {
         </div>
       </section>
 
+      {/* Key Insights Section */}
+      <section id="insights" className="section-padding bg-transparent relative z-10 border-b border-border/10">
+        <div className="max-w-5xl mx-auto space-y-24">
+          <div className="space-y-10">
+            <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Key Insights</Badge>
+            <h2 className="font-headline text-4xl md:text-6xl font-bold leading-[1.2] tracking-tight text-foreground">
+              Based on user research and interviews, a clear pattern emerged in how people experience sharing personal thoughts online for support and connection.
+            </h2>
+          </div>
+
+          {/* User Quotes Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+            {[
+              "I don’t always want advice. Sometimes I just want someone to know.",
+              "I don’t want people judging my face.",
+              "Heavy content can make difficult days worse.",
+              "Traditional social metrics feel like a performance."
+            ].map((quote, i) => (
+              <div key={i} className="relative p-12 rounded-[3rem] bg-white border border-border/40 shadow-sm transition-all hover:shadow-md group">
+                <Quote className="absolute top-8 left-8 h-8 w-8 text-primary/10 transition-colors group-hover:text-primary/20" />
+                <p className="relative z-10 text-2xl md:text-3xl font-light leading-snug text-foreground/80 italic pt-8">
+                  "{quote}"
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* Pattern Observed Block */}
+          <div className="p-12 md:p-20 rounded-[4rem] bg-foreground text-background space-y-10 shadow-2xl">
+            <div className="space-y-4">
+              <span className="text-[10px] uppercase tracking-[0.4em] font-bold text-primary-foreground/40">Common pattern observed</span>
+              <p className="text-2xl md:text-4xl font-light leading-relaxed opacity-90">
+                Users want <strong className="font-bold text-white">emotional expression</strong> and <strong className="font-bold text-white">peer support</strong>, but feel restricted by judgment, exposure anxiety, and overwhelming content environments.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Design Principles Section */}
       <section id="principles" className="section-padding bg-transparent relative z-10 border-b border-border/10">
         <div className="max-w-7xl mx-auto space-y-24">
@@ -270,42 +309,6 @@ export default function EaseItCaseStudy() {
           </div>
         </section>
       </div>
-
-      {/* Comparison */}
-      <section id="final" className="section-padding bg-transparent relative z-10 backdrop-blur-[1px]">
-        <div className="max-w-5xl mx-auto">
-          <div className="mb-24 text-center">
-            <h2 className="font-headline text-5xl md:text-7xl font-bold mb-6 tracking-tight">Shifting the Paradigm</h2>
-            <p className="text-muted-foreground font-light text-xl">Reimagining social interactions for emotional safety.</p>
-          </div>
-          
-          <div className="overflow-hidden rounded-[3rem] shadow-xl border border-border/20 bg-white/80 backdrop-blur-md">
-            <Table>
-              <TableHeader className="bg-muted/30">
-                <TableRow>
-                  <TableHead className="py-8 px-10 text-[10px] uppercase tracking-[0.2em] font-bold text-muted-foreground font-headline">Conventional Apps</TableHead>
-                  <TableHead className="py-8 px-10 text-[10px] uppercase tracking-[0.2em] font-bold text-primary font-headline">ease it Experience</TableHead>
-                </TableRow>
-              </TableHeader>
-              <TableBody>
-                {[
-                  ["Likes & Metrics", "Hugs (Private & Non-Countable)"],
-                  ["Public Followers", "Shared Journeys & Connections"],
-                  ["Static Profile Photos", "Evolving Emotional Auras"],
-                  ["Social Validation", "Empathetic Witnessing"],
-                  ["Engagement Loops", "Reflection Intervals"],
-                  ["Performative Feeds", "Sensitive Content Safeguards"],
-                ].map(([trad, ease], i) => (
-                  <TableRow key={i} className="hover:bg-secondary/10 transition-colors">
-                    <TableCell className="py-8 px-10 font-light text-lg text-muted-foreground">{trad}</TableCell>
-                    <TableCell className="py-8 px-10 font-medium text-lg text-foreground">{ease}</TableCell>
-                  </TableRow>
-                ))}
-              </TableBody>
-            </Table>
-          </div>
-        </div>
-      </section>
 
       {/* Tooling */}
       <div className="relative z-10">
