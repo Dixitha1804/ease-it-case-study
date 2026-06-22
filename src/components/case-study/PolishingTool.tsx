@@ -32,7 +32,7 @@ export function PolishingTool() {
       <div className="max-w-5xl mx-auto relative z-10">
         <div className="mb-20 text-center">
           <span className="text-primary font-bold tracking-[0.3em] text-[10px] uppercase mb-6 block">Internal Lab</span>
-          <h2 className="font-headline text-5xl md:text-7xl mb-8">Polishing the Narrative</h2>
+          <h2 className="font-headline text-5xl md:text-7xl font-bold mb-8">Polishing the Narrative</h2>
           <p className="text-muted-foreground text-xl max-w-2xl mx-auto font-light leading-relaxed">
             As a designer, I leverage custom AI engines to refine raw field notes into compelling editorial narratives. Try the experimental engine below.
           </p>
@@ -53,7 +53,7 @@ export function PolishingTool() {
             <Button 
               onClick={handlePolish} 
               disabled={isLoading || !input}
-              className="w-full bg-primary hover:bg-primary/95 text-white py-8 rounded-full text-sm font-bold uppercase tracking-widest transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-[0.98]"
+              className="w-full bg-primary hover:bg-primary/95 text-white py-8 rounded-full text-sm font-bold uppercase tracking-widest transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-[0.98] font-body"
             >
               {isLoading ? (
                 <>
@@ -94,7 +94,7 @@ export function PolishingTool() {
                     variant="ghost" 
                     size="sm" 
                     onClick={() => setOutput('')}
-                    className="text-[10px] uppercase tracking-widest font-bold text-muted-foreground hover:text-primary"
+                    className="text-[10px] uppercase tracking-widest font-bold text-muted-foreground hover:text-primary font-body"
                   >
                     <RotateCcw className="h-3 w-3 mr-2" />
                     Reset Engine

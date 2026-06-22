@@ -1,12 +1,12 @@
+'use client';
+
 import { MockupDevice } from '@/components/case-study/MockupDevice';
 import { PolishingTool } from '@/components/case-study/PolishingTool';
 import { FloatingNav } from '@/components/case-study/FloatingNav';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
-import { Card, CardContent } from '@/components/ui/card';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { Heart, ShieldCheck, UserCircle, Target, ArrowRight } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { ArrowRight } from 'lucide-react';
 
 export default function EaseItCaseStudy() {
   const images = PlaceHolderImages;
@@ -28,9 +28,9 @@ export default function EaseItCaseStudy() {
                 <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
                 Product Design Case Study
               </Badge>
-              <h1 className="font-headline text-7xl md:text-[9rem] leading-[0.85] tracking-tighter text-foreground">
+              <h1 className="font-headline text-7xl md:text-[9rem] font-bold leading-[0.85] tracking-tighter text-foreground">
                 Designing <br />
-                <span className="italic font-normal text-primary">Ease It</span>
+                <span className="text-primary">Ease It</span>
               </h1>
               <p className="max-w-xl text-xl md:text-2xl text-muted-foreground font-light leading-relaxed">
                 Creating a wellbeing ecosystem where reflection stays personal while support stays human.
@@ -41,19 +41,19 @@ export default function EaseItCaseStudy() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 pt-12 border-t border-foreground/5">
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4">Role</p>
-                <p className="text-xl font-headline">Product <br /> Designer</p>
+                <p className="text-xl font-headline font-semibold">Product <br /> Designer</p>
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4">Timeline</p>
-                <p className="text-xl font-headline">6 weeks</p>
+                <p className="text-xl font-headline font-semibold">6 weeks</p>
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4">Platform</p>
-                <p className="text-xl font-headline">Mobile · iOS & Android</p>
+                <p className="text-xl font-headline font-semibold">Mobile · iOS & Android</p>
               </div>
               <div>
                 <p className="text-[10px] uppercase tracking-widest text-muted-foreground font-bold mb-4">Focus</p>
-                <p className="text-xl font-headline leading-tight">Mental health <br /> Community <br /> Emotional Safety</p>
+                <p className="text-xl font-headline font-semibold leading-tight">Mental health <br /> Community</p>
               </div>
             </div>
           </div>
@@ -75,7 +75,7 @@ export default function EaseItCaseStudy() {
       {/* Philosophy Section */}
       <section id="why" className="section-padding bg-card border-y border-border/30">
         <div className="max-w-4xl mx-auto">
-          <h2 className="font-headline text-5xl md:text-8xl mb-16 italic text-foreground leading-tight">
+          <h2 className="font-headline text-5xl md:text-8xl font-bold mb-16 text-foreground leading-tight">
             Witnessing, not advising.
           </h2>
           <div className="space-y-10 text-2xl md:text-3xl font-light leading-relaxed text-muted-foreground max-w-3xl">
@@ -86,7 +86,7 @@ export default function EaseItCaseStudy() {
               Existing wellness apps focus on private journaling or AI bots. Social media encourages performance and public validation.
             </p>
             <p className="text-foreground font-normal">
-              Ease It was designed to occupy the sacred space in between.
+              <span className="font-headline font-semibold">Ease It</span> was designed to occupy the sacred space in between.
             </p>
           </div>
         </div>
@@ -97,13 +97,13 @@ export default function EaseItCaseStudy() {
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-32">
             <span className="text-primary font-medium tracking-[0.2em] text-[10px] uppercase mb-6 block">The Context</span>
-            <h2 className="font-headline text-5xl md:text-7xl">The Landscape of Isolation</h2>
+            <h2 className="font-headline text-5xl md:text-7xl font-bold">The Landscape of Isolation</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 relative items-start">
             <div className="text-center space-y-8 group">
               <div className="aspect-square bg-white shadow-sm rounded-full flex items-center justify-center p-8 mx-auto w-40 border border-border/10 group-hover:shadow-md transition-all duration-500">
-                <p className="font-headline text-xl">Private Journaling</p>
+                <p className="font-headline font-semibold text-xl">Private Journaling</p>
               </div>
               <ArrowRight className="mx-auto rotate-90 md:rotate-0 text-muted-foreground/20 h-8 w-8" />
               <p className="text-muted-foreground font-light text-lg">Isolation & Echo Chambers</p>
@@ -111,14 +111,14 @@ export default function EaseItCaseStudy() {
 
             <div className="text-center space-y-8 md:pt-24 scale-110">
               <div className="aspect-square bg-white shadow-xl rounded-full flex items-center justify-center p-8 mx-auto w-44 border-2 border-primary/20">
-                <p className="font-headline text-2xl text-primary">Ease It</p>
+                <p className="font-headline font-bold text-2xl text-primary">Ease It</p>
               </div>
               <p className="text-primary font-bold text-xs uppercase tracking-widest">Shared Humanity</p>
             </div>
 
             <div className="text-center space-y-8 group">
               <div className="aspect-square bg-white shadow-sm rounded-full flex items-center justify-center p-8 mx-auto w-40 border border-border/10 group-hover:shadow-md transition-all duration-500">
-                <p className="font-headline text-xl">Social Media</p>
+                <p className="font-headline font-semibold text-xl">Social Media</p>
               </div>
               <ArrowRight className="mx-auto rotate-90 md:rotate-0 text-muted-foreground/20 h-8 w-8" />
               <p className="text-muted-foreground font-light text-lg">Performance & Pressure</p>
@@ -136,7 +136,7 @@ export default function EaseItCaseStudy() {
             <div className="editorial-grid items-center">
               <div className="col-span-12 md:col-span-5 space-y-10">
                 <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Chapter 01</Badge>
-                <h3 className="font-headline text-5xl md:text-7xl leading-tight">Support Over Validation</h3>
+                <h3 className="font-headline text-5xl md:text-7xl font-bold leading-tight">Support Over Validation</h3>
                 <div className="space-y-8 text-xl font-light text-muted-foreground leading-relaxed">
                   <p><strong className="text-foreground font-medium block mb-2 uppercase text-xs tracking-widest">The Problem</strong> Traditional 'Likes' trigger dopamine loops but create performance anxiety. Users fear sharing pain because they might get "low engagement."</p>
                   <p><strong className="text-foreground font-medium block mb-2 uppercase text-xs tracking-widest">The Decision</strong> Replaced likes with 'Hugs'. Hugs are non-countable for other users, removing the metric of popularity and centering the act of support.</p>
@@ -155,7 +155,7 @@ export default function EaseItCaseStudy() {
               </div>
               <div className="col-span-12 md:col-span-5 space-y-10 md:pl-20">
                 <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Chapter 02</Badge>
-                <h3 className="font-headline text-5xl md:text-7xl leading-tight">Guiding the First Word</h3>
+                <h3 className="font-headline text-5xl md:text-7xl font-bold leading-tight">Guiding the First Word</h3>
                 <div className="space-y-8 text-xl font-light text-muted-foreground leading-relaxed">
                   <p><strong className="text-foreground font-medium block mb-2 uppercase text-xs tracking-widest">The Problem</strong> When users are overwhelmed, they struggle to find words. The blank page is a barrier to relief.</p>
                   <p><strong className="text-foreground font-medium block mb-2 uppercase text-xs tracking-widest">The Decision</strong> A color-based emotion picker that primes the user. By selecting a feeling first, the app provides the vocabulary to begin.</p>
@@ -171,7 +171,7 @@ export default function EaseItCaseStudy() {
       <section id="final" className="section-padding bg-card">
         <div className="max-w-5xl mx-auto">
           <div className="mb-24 text-center">
-            <h2 className="font-headline text-5xl md:text-7xl mb-6">Shifting the Paradigm</h2>
+            <h2 className="font-headline text-5xl md:text-7xl font-bold mb-6">Shifting the Paradigm</h2>
             <p className="text-muted-foreground font-light text-xl">Reimagining social interactions for emotional safety.</p>
           </div>
           
@@ -179,8 +179,8 @@ export default function EaseItCaseStudy() {
             <Table>
               <TableHeader className="bg-muted/30">
                 <TableRow>
-                  <TableHead className="py-8 px-10 text-[10px] uppercase tracking-[0.2em] font-bold text-muted-foreground">Conventional Apps</TableHead>
-                  <TableHead className="py-8 px-10 text-[10px] uppercase tracking-[0.2em] font-bold text-primary">Ease It Experience</TableHead>
+                  <TableHead className="py-8 px-10 text-[10px] uppercase tracking-[0.2em] font-bold text-muted-foreground font-headline">Conventional Apps</TableHead>
+                  <TableHead className="py-8 px-10 text-[10px] uppercase tracking-[0.2em] font-bold text-primary font-headline">Ease It Experience</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -209,16 +209,16 @@ export default function EaseItCaseStudy() {
       {/* Reflection & Closing */}
       <section id="learnings" className="section-padding bg-foreground text-background">
         <div className="max-w-4xl mx-auto space-y-20">
-          <h2 className="font-headline text-6xl md:text-9xl italic font-light opacity-90">Reflection.</h2>
+          <h2 className="font-headline text-6xl md:text-9xl font-bold opacity-90">Reflection.</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-20">
             <div className="space-y-8">
-              <h3 className="font-headline text-3xl text-primary-foreground/90">Function Over Convention</h3>
+              <h3 className="font-headline text-3xl font-semibold text-primary-foreground/90">Function Over Convention</h3>
               <p className="font-light text-xl leading-relaxed opacity-70">
                 Designing for emotional wellbeing required questioning common social conventions. Small interaction decisions, such as removing public metrics, had a larger emotional impact than adding complex features.
               </p>
             </div>
             <div className="space-y-8">
-              <h3 className="font-headline text-3xl text-primary-foreground/90">Safety as a Foundation</h3>
+              <h3 className="font-headline text-3xl font-semibold text-primary-foreground/90">Safety as a Foundation</h3>
               <p className="font-light text-xl leading-relaxed opacity-70">
                 Emotional safety isn't a feature; it's the core architecture. Building a product where users can be vulnerable means designing friction back into the experience—asking "Are you ready?" is a gesture of profound care.
               </p>
@@ -227,7 +227,7 @@ export default function EaseItCaseStudy() {
           
           <div className="pt-32 border-t border-background/10 text-center">
             <p className="text-muted-foreground uppercase tracking-[0.4em] text-[10px] mb-10 opacity-50 font-bold">Case Study Crafted by</p>
-            <h4 className="font-headline text-4xl md:text-6xl mb-4">Your Name</h4>
+            <h4 className="font-headline text-4xl md:text-6xl font-bold mb-4">Your Name</h4>
             <p className="opacity-40 font-light text-lg">Senior Product Designer • 2024</p>
           </div>
         </div>
