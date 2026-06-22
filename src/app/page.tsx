@@ -1,3 +1,4 @@
+
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';
@@ -14,9 +15,9 @@ export default function EaseItCaseStudy() {
     <main className="min-h-screen bg-[#FDFBF7] selection:bg-primary/10 relative overflow-x-hidden font-body">
       {/* Background Cloud Gradients - Strategically placed for high-end look */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
-        <div className="absolute top-[-10%] right-[-5%] w-[60vw] h-[60vw] bg-[#4E88CB]/15 blur-[120px] rounded-full animate-drift-slow" />
+        <div className="absolute top-[-5%] right-[-5%] w-[60vw] h-[60vw] bg-[#4E88CB]/15 blur-[120px] rounded-full animate-drift-slow" />
         <div className="absolute bottom-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-[#4E88CB]/10 blur-[140px] rounded-full animate-drift" />
-        <div className="absolute top-[30%] left-[5%] w-[40vw] h-[40vw] bg-accent/20 blur-[130px] rounded-full animate-drift-slow opacity-40" />
+        <div className="absolute top-[35%] left-[10%] w-[35vw] h-[35vw] bg-accent/20 blur-[130px] rounded-full animate-drift-slow opacity-40" />
       </div>
 
       <FloatingNav />
@@ -25,21 +26,23 @@ export default function EaseItCaseStudy() {
       <section className="relative pt-48 pb-24 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-16">
-            <div className="space-y-10">
-              <div className="space-y-4">
-                <h1 className="font-headline text-7xl md:text-8xl font-medium tracking-tighter text-foreground lowercase">
+            <div className="space-y-12">
+              <div className="space-y-2">
+                <h1 className="font-headline text-2xl md:text-3xl font-medium tracking-tight text-foreground lowercase">
                   ease it
                 </h1>
               </div>
               
               <div className="space-y-8">
-                <h2 className="font-headline text-4xl md:text-6xl font-semibold tracking-tight text-foreground/90 leading-[1.1]">
+                <h2 className="font-headline text-5xl md:text-7xl font-semibold tracking-tight text-foreground/90 leading-[1.1]">
                   Share. Connect.<br />
                   <span className="text-brand-blue">Breath.</span>
                 </h2>
-                <p className="max-w-[480px] text-lg md:text-[21px] text-muted-foreground font-body font-light leading-relaxed">
-                  A safe space for your thoughts, feelings, and moments.
-                </p>
+                <div className="max-w-[480px]">
+                  <p className="text-xl md:text-[22px] text-muted-foreground font-body font-light leading-relaxed">
+                    A safe space for your thoughts, feelings, and moments.
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -65,12 +68,12 @@ export default function EaseItCaseStudy() {
           </div>
 
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="relative w-full max-w-[260px]">
+            <div className="relative w-full max-w-[280px]">
               <MockupDevice 
                 src={images[0].imageUrl} 
                 alt={images[0].description} 
                 hint={images[0].imageHint}
-                className="w-full"
+                className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
               />
             </div>
           </div>
