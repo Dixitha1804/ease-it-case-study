@@ -8,7 +8,7 @@ export function FloatingNav() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 100);
+      setIsScrolled(window.scrollY > 50);
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
@@ -16,16 +16,30 @@ export function FloatingNav() {
 
   return (
     <nav className={cn(
-      "fixed top-8 left-1/2 -translate-x-1/2 z-50 transition-all duration-500 ease-in-out",
-      isScrolled ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-4 pointer-events-none"
+      "fixed top-0 left-0 right-0 z-50 transition-all duration-700 ease-in-out border-b py-6 px-[8vw]",
+      isScrolled ? "bg-white/80 backdrop-blur-md border-border/40 py-4 shadow-sm" : "bg-transparent border-transparent"
     )}>
-      <div className="bg-white/80 backdrop-blur-md border border-border/40 rounded-full px-6 py-2 shadow-sm flex items-center gap-8">
-        <span className="text-xs font-bold uppercase tracking-widest text-primary">Ease It</span>
-        <div className="flex items-center gap-6">
-          <a href="#problem" className="text-[10px] uppercase tracking-widest font-medium hover:text-primary transition-colors">Problem</a>
-          <a href="#principles" className="text-[10px] uppercase tracking-widest font-medium hover:text-primary transition-colors">Principles</a>
-          <a href="#solution" className="text-[10px] uppercase tracking-widest font-medium hover:text-primary transition-colors">Solution</a>
-          <a href="#tool" className="text-[10px] uppercase tracking-widest font-medium hover:text-primary transition-colors">Lab</a>
+      <div className="max-w-7xl mx-auto flex items-center justify-between">
+        {/* Brand */}
+        <div className="flex items-center gap-3">
+          <div className="w-4 h-4 rounded-full bg-primary/40" />
+          <div className="flex items-center gap-2">
+            <span className="text-xs font-bold uppercase tracking-[0.2em] text-foreground">Ease It</span>
+            <span className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground font-light">/ Case Study</span>
+          </div>
+        </div>
+
+        {/* Links */}
+        <div className="hidden md:flex items-center gap-12">
+          <a href="#why" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Why</a>
+          <a href="#chapters" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Chapters</a>
+          <a href="#final" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Final</a>
+          <a href="#learnings" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Learnings</a>
+        </div>
+
+        {/* Info */}
+        <div className="hidden lg:block">
+          <span className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground font-medium">2024 · 6 WKS</span>
         </div>
       </div>
     </nav>
