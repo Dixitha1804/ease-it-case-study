@@ -1,4 +1,3 @@
-
 'use client';
 
 import Image from 'next/image';
@@ -20,7 +19,7 @@ export function MockupDevice({ src, alt, className, hint }: MockupDeviceProps) {
           {/* Screen Content Container */}
           <div className="absolute inset-0 overflow-hidden rounded-[2.8rem] bg-[#FDFBF7] z-10">
             {/* The Image itself fills the container exactly */}
-            <div className="absolute inset-0 w-full h-full">
+            <div className="relative w-full h-full">
               <Image
                 src={src}
                 alt={alt}

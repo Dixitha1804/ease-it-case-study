@@ -1,4 +1,3 @@
-
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';
@@ -13,7 +12,7 @@ export default function EaseItCaseStudy() {
 
   return (
     <main className="min-h-screen bg-[#FDFBF7] selection:bg-primary/10 relative overflow-x-hidden font-body">
-      {/* Background Cloud Gradients */}
+      {/* Background Cloud Gradients - Strategically placed for high-end look */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
         <div className="absolute top-[-10%] right-[-5%] w-[60vw] h-[60vw] bg-[#4E88CB]/15 blur-[120px] rounded-full animate-drift-slow" />
         <div className="absolute bottom-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-[#4E88CB]/10 blur-[140px] rounded-full animate-drift" />
@@ -34,11 +33,11 @@ export default function EaseItCaseStudy() {
               </div>
               
               <div className="space-y-8">
-                <h2 className="font-headline text-3xl md:text-5xl font-semibold tracking-tight text-foreground/90 leading-[1.2]">
+                <h2 className="font-headline text-4xl md:text-6xl font-semibold tracking-tight text-foreground/90 leading-[1.1]">
                   Share. Connect.<br />
                   <span className="text-brand-blue">Breath.</span>
                 </h2>
-                <p className="max-w-[520px] text-lg md:text-[21px] text-muted-foreground font-body font-light leading-relaxed">
+                <p className="max-w-[480px] text-lg md:text-[21px] text-muted-foreground font-body font-light leading-relaxed">
                   A safe space for your thoughts, feelings, and moments.
                 </p>
               </div>
@@ -66,7 +65,7 @@ export default function EaseItCaseStudy() {
           </div>
 
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="relative w-full max-w-[280px]">
+            <div className="relative w-full max-w-[260px]">
               <MockupDevice 
                 src={images[0].imageUrl} 
                 alt={images[0].description} 
@@ -115,14 +114,14 @@ export default function EaseItCaseStudy() {
                 </div>
               </div>
               <div className="col-span-12 md:col-span-7 flex justify-center items-center">
-                <MockupDevice src={images[1].imageUrl} alt="Community Feed" hint="app community feed" className="max-w-[280px]" />
+                <MockupDevice src={images[1].imageUrl} alt="Community Feed" hint="app community feed" className="max-w-[260px]" />
               </div>
             </div>
 
             {/* Chapter 2 */}
             <div className="editorial-grid items-center flex flex-col-reverse md:grid">
               <div className="col-span-12 md:col-span-7 flex justify-center items-center">
-                <MockupDevice src={images[2].imageUrl} alt="Emotion Picker" hint="emotion selection interface" className="max-w-[280px]" />
+                <MockupDevice src={images[2].imageUrl} alt="Emotion Picker" hint="emotion selection interface" className="max-w-[260px]" />
               </div>
               <div className="col-span-12 md:col-span-5 space-y-10 md:pl-20">
                 <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Chapter 02</Badge>
