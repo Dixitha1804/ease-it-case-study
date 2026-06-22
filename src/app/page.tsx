@@ -1,7 +1,6 @@
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';
-import { PolishingTool } from '@/components/case-study/PolishingTool';
 import { FloatingNav } from '@/components/case-study/FloatingNav';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
@@ -21,7 +20,7 @@ export default function EaseItCaseStudy() {
 
       <FloatingNav />
       
-      {/* Hero Section - Mockup on Left, ease it smaller */}
+      {/* Hero Section - Mockup on Left */}
       <section className="relative pt-48 pb-24 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Mockup on the Left */}
@@ -405,35 +404,6 @@ export default function EaseItCaseStudy() {
           </div>
         </div>
       </section>
-
-      {/* Chapters */}
-      <div id="chapters" className="bg-transparent relative z-10">
-        <section className="section-padding">
-          <div className="max-w-7xl mx-auto space-y-64">
-            
-            {/* Chapter 2 */}
-            <div className="editorial-grid items-center flex flex-col-reverse md:grid">
-              <div className="col-span-12 md:col-span-7 flex justify-center items-center">
-                <MockupDevice src={images[2].imageUrl} alt="Emotion Picker" hint="emotion selection interface" className="max-w-[260px]" />
-              </div>
-              <div className="col-span-12 md:col-span-5 space-y-10 md:pl-20">
-                <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Chapter 02</Badge>
-                <h3 className="font-headline text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight">Guiding the First Word</h3>
-                <div className="space-y-8 text-lg md:text-xl font-light text-muted-foreground leading-relaxed">
-                  <p><strong className="text-foreground font-semibold block mb-2 uppercase text-[10px] tracking-widest">The Problem</strong> When users are overwhelmed, they struggle to find words. The blank page is a barrier to relief.</p>
-                  <p><strong className="text-foreground font-semibold block mb-2 uppercase text-[10px] tracking-widest">The Decision</strong> A color-based emotion picker that primes the user. By selecting a feeling first, the app provides the vocabulary to begin.</p>
-                  <p className="italic text-foreground/80">"Result: Reduced time-to-first-sentence by 25 seconds in usability testing."</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-
-      {/* Tooling */}
-      <div className="relative z-10">
-        <PolishingTool />
-      </div>
 
       {/* Reflection */}
       <section id="learnings" className="section-padding bg-foreground text-background relative z-10">
