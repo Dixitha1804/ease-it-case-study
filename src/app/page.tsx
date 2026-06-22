@@ -483,6 +483,62 @@ export default function EaseItCaseStudy() {
         </div>
       </section>
 
+      {/* Showcase Section */}
+      <section id="showcase" className="section-padding bg-transparent relative z-10 border-b border-border/10">
+        <div className="max-w-7xl mx-auto space-y-24">
+          <div className="space-y-10 text-center">
+            <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">The Product</Badge>
+            <h2 className="font-headline text-5xl md:text-8xl font-bold leading-[1.1] tracking-tighter text-foreground">
+              Final Product Showcase
+            </h2>
+            <p className="text-xl md:text-2xl font-light text-muted-foreground max-w-2xl mx-auto">
+              A comprehensive look at the ease it experience.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 items-start">
+            <div className="space-y-12 pt-12">
+              <MockupDevice 
+                src={images.find(img => img.id === 'aura-mockup')?.imageUrl || ''} 
+                alt="Aura Identity" 
+                hint="aura screen"
+                className="rotate-y-[8deg]"
+              />
+              <div className="px-8 text-center space-y-4">
+                <h3 className="text-2xl font-bold font-headline">Aura Identity</h3>
+                <p className="text-muted-foreground font-light">Dynamic, generative identity that evolves with your emotional journey.</p>
+              </div>
+            </div>
+            
+            <div className="space-y-12">
+              <MockupDevice 
+                src={images.find(img => img.id === 'journal-mockup')?.imageUrl || ''} 
+                alt="Journal Interface" 
+                hint="journal screen"
+                className="scale-110"
+              />
+              <div className="px-8 text-center space-y-4">
+                <h3 className="text-2xl font-bold font-headline">Conscious Journaling</h3>
+                <p className="text-muted-foreground font-light">A minimalist space for deep reflection and intentional sharing.</p>
+              </div>
+            </div>
+
+            <div className="space-y-12 pt-12">
+              <MockupDevice 
+                src={images.find(img => img.id === 'emotion-picker')?.imageUrl || ''} 
+                alt="Emotion Picker" 
+                hint="emotion screen"
+                className="rotate-y-[-8deg]"
+              />
+              <div className="px-8 text-center space-y-4">
+                <h3 className="text-2xl font-bold font-headline">Emotional Clarity</h3>
+                <p className="text-muted-foreground font-light">Structured tools to help identify and navigate complex feelings.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Reflection */}
       <section id="learnings" className="section-padding bg-foreground text-background relative z-10">
         <div className="max-w-4xl mx-auto space-y-20">
