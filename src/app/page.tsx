@@ -6,6 +6,7 @@ import { FloatingNav } from '@/components/case-study/FloatingNav';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
+import { ArrowRight } from 'lucide-react';
 
 export default function EaseItCaseStudy() {
   const images = PlaceHolderImages;
@@ -89,8 +90,71 @@ export default function EaseItCaseStudy() {
           </h2>
           <div className="space-y-10 text-xl md:text-2xl font-light leading-relaxed text-muted-foreground max-w-4xl">
             <p>
-              <strong className="font-semibold text-foreground">ease it</strong> is a wellbeing platform where users can privately reflect, anonymously share their stories, and find support without compromising their peace.
+              <strong className="font-semibold text-foreground italic">ease it</strong> is a wellbeing platform where users can privately reflect, anonymously share their stories, and find support without compromising their peace.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Problem Section */}
+      <section id="problem" className="section-padding bg-transparent relative z-10 border-b border-border/10">
+        <div className="max-w-5xl mx-auto space-y-32">
+          {/* Problem Statement */}
+          <div className="space-y-10">
+            <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">The Problem</Badge>
+            <h2 className="font-headline text-4xl md:text-6xl font-bold leading-[1.2] tracking-tight text-foreground">
+              Existing wellbeing apps support reflection and guided help, but often miss genuine human connection and peer understanding.
+            </h2>
+          </div>
+
+          {/* Diagram Structure */}
+          <div className="space-y-16">
+            <p className="text-[10px] uppercase tracking-[0.2em] font-bold text-muted-foreground/60">Existing Wellbeing Experiences</p>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 relative">
+              <div className="flex flex-col gap-4 p-8 rounded-[2.5rem] bg-white/40 backdrop-blur-sm border border-border/20 transition-all hover:bg-white/60">
+                <span className="text-[10px] uppercase tracking-widest font-bold text-primary/40">Journaling Apps</span>
+                <div className="flex items-center justify-between">
+                  <span className="text-xl font-medium">Private Reflections</span>
+                  <ArrowRight className="h-5 w-5 text-primary/30" />
+                  <span className="text-xl font-light text-muted-foreground">Self-Contained</span>
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-4 p-8 rounded-[2.5rem] bg-white/40 backdrop-blur-sm border border-border/20 transition-all hover:bg-white/60">
+                <span className="text-[10px] uppercase tracking-widest font-bold text-primary/40">Guided Conversations</span>
+                <div className="flex items-center justify-between">
+                  <span className="text-xl font-medium">Structured Conversations</span>
+                  <ArrowRight className="h-5 w-5 text-primary/30" />
+                  <span className="text-xl font-light text-muted-foreground">Clinical Flow</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="text-center pt-8">
+              <p className="text-xl md:text-2xl font-light italic text-muted-foreground">
+                "Misses the feeling of being heard, understood, and supported."
+              </p>
+            </div>
+          </div>
+
+          {/* Opportunity Section */}
+          <div className="relative p-12 md:p-24 rounded-[4rem] bg-white border border-border/40 shadow-sm overflow-hidden group">
+            <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 blur-[100px] rounded-full -translate-y-1/2 translate-x-1/2 group-hover:bg-primary/10 transition-all duration-700" />
+            
+            <div className="relative z-10 space-y-12">
+              <h3 className="font-headline text-[10px] uppercase tracking-[0.4em] font-bold text-primary">Opportunity</h3>
+              <p className="font-headline text-3xl md:text-5xl font-bold leading-[1.1] tracking-tight text-foreground max-w-4xl">
+                There is a missing middle space between <span className="text-primary/60">private reflection</span> and <span className="text-primary/60">meaningful human connection</span>.
+              </p>
+              
+              <div className="pt-16 border-t border-border/10 flex items-center justify-between gap-8">
+                <p className="font-headline text-4xl md:text-7xl font-bold lowercase tracking-tighter">
+                  EZIT <span className="text-muted-foreground font-light text-lg md:text-2xl uppercase font-body tracking-[0.3em] ml-4">fills this gap.</span>
+                </p>
+                <div className="hidden md:block h-px flex-1 bg-border/20" />
+              </div>
+            </div>
           </div>
         </div>
       </section>
