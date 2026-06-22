@@ -15,7 +15,7 @@ export function MockupDevice({ src, alt, className, hint }: MockupDeviceProps) {
     <div className={cn("relative mx-auto w-full group perspective-1000", className)}>
       <div className="relative preserve-3d animate-float-tilt transition-transform duration-700 hover:rotate-x-0 hover:rotate-y-0">
         {/* Phone Case Frame */}
-        <div className="relative aspect-[9/18.5] rounded-[3.5rem] border-[10px] border-[#1A1A1A] bg-[#1A1A1A] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.4)] overflow-hidden">
+        <div className="relative aspect-[9/19.5] rounded-[3.5rem] border-[10px] border-[#1A1A1A] bg-[#1A1A1A] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.4)] overflow-hidden">
           {/* Screen Content Container */}
           <div className="absolute inset-0 overflow-hidden rounded-[2.8rem] bg-[#FDFBF7] z-10">
             {/* The Image itself fills the container */}
