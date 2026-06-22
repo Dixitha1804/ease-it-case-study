@@ -1,3 +1,4 @@
+
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';

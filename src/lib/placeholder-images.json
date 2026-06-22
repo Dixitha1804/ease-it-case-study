@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-phone",
-      "description": "Floating phone mockup showing the Ease It community feed",
-      "imageUrl": "https://picsum.photos/seed/easeit-hero/800/1600",
-      "imageHint": "mobile app community feed"
+      "description": "Ease It mobile app onboarding screen with starry background and start button",
+      "imageUrl": "https://picsum.photos/seed/easeit-onboarding/800/1600",
+      "imageHint": "mobile app onboarding starry"
     },
     {
       "id": "aura-mockup",
