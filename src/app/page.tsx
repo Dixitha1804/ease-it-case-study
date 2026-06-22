@@ -411,22 +411,6 @@ export default function EaseItCaseStudy() {
         <section className="section-padding">
           <div className="max-w-7xl mx-auto space-y-64">
             
-            {/* Chapter 1 */}
-            <div className="editorial-grid items-center">
-              <div className="col-span-12 md:col-span-5 space-y-10">
-                <Badge variant="outline" className="text-primary border-primary/30 bg-primary/5 rounded-full px-5 py-1.5 text-[10px] uppercase tracking-widest font-bold">Chapter 01</Badge>
-                <h3 className="font-headline text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight">Support Over Validation</h3>
-                <div className="space-y-8 text-lg md:text-xl font-light text-muted-foreground leading-relaxed">
-                  <p><strong className="text-foreground font-semibold block mb-2 uppercase text-[10px] tracking-widest">The Problem</strong> Traditional 'Likes' trigger dopamine loops but create performance anxiety. Users fear sharing pain because they might get "low engagement."</p>
-                  <p><strong className="text-foreground font-semibold block mb-2 uppercase text-[10px] tracking-widest">The Decision</strong> Replaced likes with 'Hugs'. Hugs are non-countable for other users, removing the metric of popularity and centering the act of support.</p>
-                  <p className="italic text-foreground/80">"Impact: Users shared 40% more vulnerable thoughts compared to the initial MVP."</p>
-                </div>
-              </div>
-              <div className="col-span-12 md:col-span-7 flex justify-center items-center">
-                <MockupDevice src={images[1].imageUrl} alt="Community Feed" hint="app community feed" className="max-w-[260px]" />
-              </div>
-            </div>
-
             {/* Chapter 2 */}
             <div className="editorial-grid items-center flex flex-col-reverse md:grid">
               <div className="col-span-12 md:col-span-7 flex justify-center items-center">
