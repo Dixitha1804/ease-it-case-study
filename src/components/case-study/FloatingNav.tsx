@@ -24,13 +24,13 @@ export function FloatingNav() {
         <div className="flex items-center gap-3">
           <div className="w-4 h-4 rounded-full bg-primary/40" />
           <div className="flex items-center gap-2">
-            <span className="text-sm font-bold tracking-[0.05em] text-foreground font-headline lowercase">ease it</span>
-            <span className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground font-light">/ Case Study</span>
+            <span className="text-sm font-semibold tracking-[0.05em] text-foreground font-headline lowercase">ease it</span>
+            <span className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground font-light font-body">/ Case Study</span>
           </div>
         </div>
 
         {/* Links */}
-        <div className="hidden md:flex items-center gap-12">
+        <div className="hidden md:flex items-center gap-12 font-body">
           <a href="#why" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Why</a>
           <a href="#chapters" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Chapters</a>
           <a href="#final" className="text-[10px] uppercase tracking-[0.3em] font-medium hover:text-primary transition-colors">Final</a>
@@ -38,7 +38,7 @@ export function FloatingNav() {
         </div>
 
         {/* Info */}
-        <div className="hidden lg:block">
+        <div className="hidden lg:block font-body">
           <span className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground font-medium">2024 · 6 WKS</span>
         </div>
       </div>
