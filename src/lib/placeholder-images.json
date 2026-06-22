@@ -1,39 +1,45 @@
 {
   "placeholderImages": [
     {
+      "id": "hero-mockup",
+      "description": "ease it app main screen hero",
+      "imageUrl": "/images/main-screen-ease-it.png",
+      "imageHint": "mobile onboarding"
+    },
+    {
       "id": "aura-mockup",
       "description": "ease it aura identity selection screen",
-      "imageUrl": "https://picsum.photos/seed/aura/600/1300",
+      "imageUrl": "/images/main-screen-ease-it-1.png",
       "imageHint": "abstract aura"
     },
     {
       "id": "journal-mockup",
       "description": "ease it private journaling space",
-      "imageUrl": "https://picsum.photos/seed/journal/600/1300",
+      "imageUrl": "/images/aura-generator.png",
       "imageHint": "minimalist text"
     },
     {
       "id": "emotion-picker",
       "description": "Minimalist emotion selection interface",
-      "imageUrl": "https://picsum.photos/seed/emotion/600/1300",
+      "imageUrl": "/images/select-emotion.png",
       "imageHint": "interface elements"
     },
     {
       "id": "reflection-calendar",
       "description": "Circular reflection calendar showing progress",
-      "imageUrl": "https://picsum.photos/seed/calendar/600/1300",
+      "imageUrl": "/images/reflection.png",
       "imageHint": "data visualization"
     },
     {
       "id": "safety-settings",
       "description": "Emotional safety boundaries and filter settings",
-      "imageUrl": "https://picsum.photos/seed/safety/600/1300",
+      "imageUrl": "/images/community-post.png",
       "imageHint": "safety toggle"
     },
     {
       "id": "community-feed",
       "description": "Supportive community feed with hugs",
-      "imageUrl": "https://picsum.photos/seed/community/600/1300",
+      "imageUrl": "/images/reflection-habit-builder.png",
       "imageHint": "community feed"
     }
   ]
