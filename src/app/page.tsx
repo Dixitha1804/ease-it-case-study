@@ -89,7 +89,7 @@ export default function EaseItCaseStudy() {
           </h2>
           <div className="space-y-10 text-xl md:text-2xl font-light leading-relaxed text-muted-foreground max-w-4xl">
             <p>
-              A wellbeing platform where users can privately reflect, anonymously share their stories, and find support without compromising their peace.
+              ease it is a wellbeing platform where users can privately reflect, anonymously share their stories, and find support without compromising their peace.
             </p>
           </div>
         </div>
