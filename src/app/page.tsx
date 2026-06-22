@@ -12,7 +12,7 @@ export default function EaseItCaseStudy() {
 
   return (
     <main className="min-h-screen bg-[#FDFBF7] selection:bg-primary/10 relative overflow-x-hidden font-body">
-      {/* Background Cloud Gradients - Strategically placed for high-end look */}
+      {/* Background Cloud Gradients */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
         <div className="absolute top-[-5%] right-[-5%] w-[60vw] h-[60vw] bg-[#4E88CB]/15 blur-[120px] rounded-full animate-drift-slow" />
         <div className="absolute bottom-[-10%] left-[-10%] w-[50vw] h-[50vw] bg-[#4E88CB]/10 blur-[140px] rounded-full animate-drift" />
@@ -79,21 +79,15 @@ export default function EaseItCaseStudy() {
         </div>
       </section>
 
-      {/* Philosophy Section */}
-      <section id="why" className="section-padding bg-transparent relative z-10 border-y border-border/10">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="font-headline text-5xl md:text-7xl font-bold mb-16 text-foreground leading-tight tracking-tight">
-            Witnessing, not advising.
+      {/* Overview Section */}
+      <section id="overview" className="section-padding bg-transparent relative z-10 border-y border-border/10">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="font-headline text-4xl md:text-6xl font-bold mb-16 text-foreground leading-[1.2] tracking-tight">
+            How I designed a wellbeing ecosystem where users can safely share their stories, find inspiration, and protect their peace.
           </h2>
-          <div className="space-y-10 text-xl md:text-2xl font-light leading-relaxed text-muted-foreground max-w-3xl">
+          <div className="space-y-10 text-xl md:text-2xl font-light leading-relaxed text-muted-foreground max-w-4xl">
             <p>
-              In a world obsessed with fixing, sometimes the most profound healing comes from simply being seen.
-            </p>
-            <p>
-              Existing wellness apps focus on private journaling or AI bots. Social media encourages performance and public validation.
-            </p>
-            <p className="text-foreground font-normal">
-              <span className="font-headline font-medium lowercase">ease it</span> was designed to occupy the sacred space in between.
+              <span className="font-headline font-medium lowercase text-foreground">ease it</span> is a dual-layered wellbeing platform that bridges private self-reflection with meaningful human connection. By combining private journaling with a thoughtfully designed anonymous community, it empowers users to share on their own terms, find comfort in shared experiences, and protect their emotional wellbeing through intentional safety-first design.
             </p>
           </div>
         </div>
