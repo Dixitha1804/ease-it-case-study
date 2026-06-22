@@ -1,3 +1,4 @@
+
 'use client';
 
 import Image from 'next/image';
@@ -15,7 +16,7 @@ export function MockupDevice({ src, alt, className, hint, animate = true }: Mock
   return (
     <div className={cn("relative mx-auto w-full group perspective-1000", className)}>
       <div className={cn(
-        "relative preserve-3d transition-transform duration-700 hover:rotate-x-0 hover:rotate-y-0",
+        "relative preserve-3d transition-transform duration-700",
         animate && "animate-float-tilt"
       )}>
         {/* Phone Case Frame */}

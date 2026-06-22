@@ -1,3 +1,4 @@
+
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';
@@ -29,7 +30,7 @@ export default function EaseItCaseStudy() {
               <MockupDevice 
                 src={'/images/main-screen-ease-it.png'} 
                 alt="ease it app mockup" 
-                className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
+                className="w-full"
                 hint="mobile onboarding"
               />
             </div>
