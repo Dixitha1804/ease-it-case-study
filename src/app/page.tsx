@@ -24,7 +24,20 @@ export default function EaseItCaseStudy() {
       {/* Hero Section */}
       <section className="relative pt-48 pb-24 px-6 md:px-[8vw] min-h-[90vh] flex flex-col justify-center z-10">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-7 space-y-16">
+          {/* Mockup on the Left (Swapped from right) */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-start order-2 lg:order-1">
+            <div className="relative w-full max-w-[280px]">
+              <MockupDevice 
+                src={images[0].imageUrl} 
+                alt={images[0].description} 
+                hint={images[0].imageHint}
+                className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
+              />
+            </div>
+          </div>
+
+          {/* Text on the Right (Swapped from left) */}
+          <div className="lg:col-span-7 space-y-16 order-1 lg:order-2">
             <div className="space-y-12">
               <div className="space-y-2">
                 <h1 className="font-headline text-2xl md:text-3xl font-medium tracking-tight text-foreground lowercase">
@@ -65,17 +78,6 @@ export default function EaseItCaseStudy() {
               </div>
             </div>
           </div>
-
-          <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="relative w-full max-w-[280px]">
-              <MockupDevice 
-                src={images[0].imageUrl} 
-                alt={images[0].description} 
-                hint={images[0].imageHint}
-                className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
-              />
-            </div>
-          </div>
         </div>
       </section>
 
@@ -83,7 +85,7 @@ export default function EaseItCaseStudy() {
       <section id="overview" className="section-padding bg-transparent relative z-10 border-y border-border/10">
         <div className="max-w-5xl mx-auto">
           <h2 className="font-headline text-4xl md:text-6xl font-bold mb-16 text-foreground leading-[1.2] tracking-tight">
-            How I designed a wellbeing ecosystem where users can safely share their stories, find inspiration, and protect their peace.
+            A safe space to share stories, find inspiration, and protect your peace.
           </h2>
           <div className="space-y-10 text-xl md:text-2xl font-light leading-relaxed text-muted-foreground max-w-4xl">
             <p>
