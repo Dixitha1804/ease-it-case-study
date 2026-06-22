@@ -89,7 +89,7 @@ export default function EaseItCaseStudy() {
           </h2>
           <div className="space-y-10 text-xl md:text-2xl font-light leading-relaxed text-muted-foreground max-w-4xl">
             <p>
-              <span className="font-headline font-medium lowercase text-foreground">ease it</span> is a dual-layered wellbeing platform that bridges private self-reflection with meaningful human connection. By combining private journaling with a thoughtfully designed anonymous community, it empowers users to share on their own terms, find comfort in shared experiences, and protect their emotional wellbeing through intentional safety-first design.
+              A wellbeing platform where users can privately reflect, anonymously share their stories, and find support without compromising their peace.
             </p>
           </div>
         </div>
