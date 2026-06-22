@@ -1,4 +1,3 @@
-
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';
@@ -36,7 +35,7 @@ export default function EaseItCaseStudy() {
               <div className="space-y-8">
                 <h2 className="font-headline text-5xl md:text-7xl font-semibold tracking-tight text-foreground/90 leading-[1.1]">
                   Share. Connect.<br />
-                  <span className="text-brand-blue">Breath.</span>
+                  <span className="text-[#4E88CB]">Breath.</span>
                 </h2>
                 <div className="max-w-[480px]">
                   <p className="text-xl md:text-[22px] text-muted-foreground font-body font-light leading-relaxed">
@@ -70,9 +69,9 @@ export default function EaseItCaseStudy() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative w-full max-w-[280px]">
               <MockupDevice 
-                src={images[0].imageUrl} 
-                alt={images[0].description} 
-                hint={images[0].imageHint}
+                src="/Android medium - 16(1).png" 
+                alt="ease it onboarding" 
+                hint="mobile onboarding"
                 className="w-full rotate-x-[4deg] rotate-y-[-8deg]"
               />
             </div>
