@@ -27,7 +27,7 @@ export default function EaseItCaseStudy() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative w-full max-w-[280px]">
               <MockupDevice 
-                src={'/images/main-screen-ease-it.png'} 
+                src={'/images/ease-it-main-screen.png'} 
                 alt="ease it app mockup" 
                 className="w-full"
                 hint="mobile onboarding"
