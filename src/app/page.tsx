@@ -556,8 +556,8 @@ export default function EaseItCaseStudy() {
           
           <div className="pt-32 border-t border-background/10 text-center">
             <p className="text-muted-foreground uppercase tracking-[0.4em] text-[10px] mb-10 opacity-50 font-bold">Case Study Crafted by</p>
-            <h4 className="font-headline text-4xl md:text-6xl font-bold mb-4">Your Name</h4>
-            <p className="opacity-40 font-light text-lg">Senior Product Designer • 2026</p>
+            <h4 className="font-headline text-4xl md:text-6xl font-bold mb-4">Dixitha</h4>
+            <p className="opacity-40 font-light text-lg">Product Designer • 2026</p>
           </div>
         </div>
       </section>
@@ -565,9 +565,7 @@ export default function EaseItCaseStudy() {
       {/* Footer */}
       <footer className="py-20 px-6 border-t border-border/10 bg-background text-center relative z-10">
         <div className="flex justify-center gap-16 text-[10px] uppercase tracking-[0.3em] font-bold text-muted-foreground">
-          <a href="#" className="hover:text-primary transition-colors">Portfolio</a>
-          <a href="#" className="hover:text-primary transition-colors">LinkedIn</a>
-          <a href="#" className="hover:text-primary transition-colors">Email</a>
+          {/* Social links removed as requested */}
         </div>
       </footer>
     </main>
