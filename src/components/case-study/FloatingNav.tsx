@@ -44,7 +44,7 @@ export function FloatingNav() {
 
         {/* Info */}
         <div className="hidden lg:block font-body">
-          <span className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground font-medium">2024 · 6 WKS</span>
+          <span className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground font-medium">2026</span>
         </div>
       </div>
     </nav>

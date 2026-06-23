@@ -1,4 +1,3 @@
-
 'use client';
 
 import { MockupDevice } from '@/components/case-study/MockupDevice';
@@ -558,7 +557,7 @@ export default function EaseItCaseStudy() {
           <div className="pt-32 border-t border-background/10 text-center">
             <p className="text-muted-foreground uppercase tracking-[0.4em] text-[10px] mb-10 opacity-50 font-bold">Case Study Crafted by</p>
             <h4 className="font-headline text-4xl md:text-6xl font-bold mb-4">Your Name</h4>
-            <p className="opacity-40 font-light text-lg">Senior Product Designer • 2024</p>
+            <p className="opacity-40 font-light text-lg">Senior Product Designer • 2026</p>
           </div>
         </div>
       </section>
